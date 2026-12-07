@@ -3,26 +3,66 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ApplyMarg — Direct Path to Your Next Career</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>
+      ApplyMarg — Latest Govt Jobs, Sarkari Result, IT &amp; Fresher Walk-in
+      Drives 2026
+    </title>
+
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="title"
+      content="ApplyMarg — Latest Govt Jobs, Sarkari Result, IT & Fresher Walk-in Drives 2026"
+    />
+    <meta
+      name="description"
+      content="ApplyMarg brings verified Govt / Sarkari recruitment notifications, IT & Corporate openings, Off-Campus Fresher drives, Internships, and Walk-in interviews across India with direct official apply links."
+    />
+    <meta
+      name="keywords"
+      content="ApplyMarg, Sarkari Result 2026, Govt Jobs India, IT Jobs for Freshers, Off Campus Drive 2026, Software Engineer Walk-in, Internship Notifications, BPSC, SSC CGL"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://applymarg.web.app/" />
+
+    <!-- Open Graph / WhatsApp / Telegram Link Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ApplyMarg" />
+    <meta property="og:url" content="https://applymarg.web.app/" />
+    <meta
+      property="og:title"
+      content="ApplyMarg — Latest Govt, IT & Fresher Job Notifications"
+    />
+    <meta
+      property="og:description"
+      content="Direct official apply links, eligibility details, exam dates, and notification PDFs for Govt, IT, Freshers & Internships."
+    />
+
+    <!-- Dynamic Google Jobs Structured Data Container -->
+    <script id="job-schema-ld" type="application/ld+json">
+      {}
+    </script>
+
+    <!-- Fonts & Tailwind CSS -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              sans: ["Inter", "sans-serif"],
-            },
-          },
-        },
-      };
-    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
     <style>
+      body {
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background-color: #f8fafc;
+        color: #0f172a;
+        -webkit-tap-highlight-color: transparent;
+      }
+      /* Hide scrollbar for clean horizontal category pills */
       .no-scrollbar::-webkit-scrollbar {
         display: none;
       }
@@ -30,1393 +70,993 @@
         -ms-overflow-style: none;
         scrollbar-width: none;
       }
+      @keyframes fadeSlideUp {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-up {
+        animation: fadeSlideUp 0.25s ease-out forwards;
+      }
     </style>
   </head>
-  <body
-    class="bg-[#F8FAFC] text-[#334155] font-sans antialiased min-h-screen flex flex-col"
-  >
-    <!-- Top Navigation Header -->
-    <header
-      class="bg-[#0F172A] text-white sticky top-0 z-40 shadow-md border-b border-slate-800"
+  <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+    <!-- Toast Notification Banner (Replaces browser alert/confirm) -->
+    <div
+      id="toast-banner"
+      class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl bg-slate-900 text-white px-4 py-3 shadow-2xl border border-slate-700 text-sm font-medium flex items-center gap-2.5 transition-all"
     >
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
-          <!-- Brand Logo & Name -->
-          <button
-            onclick="showFeedView()"
-            class="flex items-center gap-3 text-left group focus:outline-none"
-          >
-            <div
-              class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-[#2563EB] to-[#059669] flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform"
-            >
-              <svg
-                class="w-6 h-6 text-white"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.2"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
-                />
-              </svg>
-            </div>
-            <div>
-              <div class="flex items-center gap-2">
-                <span
-                  class="text-xl sm:text-2xl font-extrabold tracking-tight text-white"
-                  >Apply<span class="text-[#10B981]">Marg</span></span
-                >
-                <span
-                  class="hidden md:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30"
-                >
-                  <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path
-                      fill-rule="evenodd"
-                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                      clip-rule="evenodd"
-                    />
-                  </svg>
-                  Verified Direct Links
-                </span>
-              </div>
-              <p class="text-[11px] sm:text-xs text-slate-400 hidden sm:block">
-                Direct Path to Your Next Career
-              </p>
-            </div>
-          </button>
+      <span id="toast-icon" class="text-emerald-400 font-bold">✓</span>
+      <span id="toast-message">Action completed</span>
+    </div>
 
-          <!-- Admin Controls (Hidden from Public; Visible ONLY after Admin Login) -->
-          <div
-            id="adminNavControls"
-            class="hidden flex items-center gap-2 sm:gap-3"
-          >
-            <span
-              class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-950 text-emerald-300 border border-emerald-700/60"
+    <!-- Top Sticky Header -->
+    <header
+      class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div
+          class="flex flex-col md:flex-row md:items-center md:justify-between py-3.5 gap-3"
+        >
+          <!-- Brand Logo -->
+          <div class="flex items-center justify-between">
+            <button
+              onclick="navigateHome()"
+              class="flex items-center gap-2.5 text-left group focus:outline-none"
+            >
+              <div
+                class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center font-extrabold text-lg shadow-md shadow-blue-600/20 group-hover:scale-105 transition-transform"
+              >
+                AM
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <span
+                    class="text-xl font-extrabold tracking-tight text-slate-900"
+                    >Apply<span class="text-blue-600">Marg</span></span
+                  >
+                  <span
+                    class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200"
+                    >Verified</span
+                  >
+                </div>
+                <p class="text-xs text-slate-500 font-medium">
+                  Direct Govt, IT &amp; Fresher Recruitment Portal
+                </p>
+              </div>
+            </button>
+
+            <!-- Mobile Quick Admin Indicator -->
+            <div
+              id="admin-status-badge-mobile"
+              class="hidden md:hidden items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold"
             >
               <span
-                class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"
+                class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
               ></span>
-              Admin Active
-            </span>
-            <button
-              onclick="openPostModal()"
-              class="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-xs sm:text-sm font-semibold shadow-sm transition-all active:scale-95"
+              Admin
+            </div>
+          </div>
+
+          <!-- Global Search Bar -->
+          <div class="relative w-full md:w-96">
+            <svg
+              class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
             >
-              <svg
-                class="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M12 4v16m8-8H4"
-                />
-              </svg>
-              <span>+ Post New Job</span>
-            </button>
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"
+              />
+            </svg>
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Search SSC, Infosys, BPSC, B.Tech, Delhi..."
+              class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-slate-100/90 border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none transition-all"
+            />
             <button
-              onclick="adminLogout()"
-              class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition"
+              id="clear-search-btn"
+              onclick="clearSearch()"
+              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1 rounded-lg text-xs font-bold"
+              title="Clear search"
             >
-              Logout
+              ✕
             </button>
           </div>
         </div>
 
-        <!-- Category Navigation Strip -->
+        <!-- Horizontal Scrollable Category Navigation Strip -->
         <nav
           aria-label="Job Categories"
-          class="flex items-center gap-2 overflow-x-auto pb-3 pt-1 no-scrollbar"
+          class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 pt-0.5"
         >
           <button
             data-cat="All Jobs"
             onclick="selectCategory('All Jobs')"
-            class="cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors bg-[#2563EB] text-white shadow-sm"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-blue-600 text-white shadow-sm"
           >
             All Jobs
           </button>
           <button
             data-cat="Govt / Sarkari"
             onclick="selectCategory('Govt / Sarkari')"
-            class="cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors text-slate-300 hover:bg-slate-800 hover:text-white"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
           >
-            Govt / Sarkari
+            🏛️ Govt / Sarkari
           </button>
           <button
             data-cat="IT & Corporate"
             onclick="selectCategory('IT & Corporate')"
-            class="cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors text-slate-300 hover:bg-slate-800 hover:text-white"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
           >
-            IT & Corporate
+            💻 IT &amp; Corporate
           </button>
           <button
             data-cat="Freshers"
             onclick="selectCategory('Freshers')"
-            class="cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors text-slate-300 hover:bg-slate-800 hover:text-white"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
           >
-            Freshers
+            🎓 Freshers
           </button>
           <button
             data-cat="Internships"
             onclick="selectCategory('Internships')"
-            class="cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors text-slate-300 hover:bg-slate-800 hover:text-white"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
           >
-            Internships
+            🚀 Internships
           </button>
           <button
             data-cat="Walk-in"
             onclick="selectCategory('Walk-in')"
-            class="cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors text-slate-300 hover:bg-slate-800 hover:text-white"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
           >
-            Walk-in
+            📍 Walk-in
           </button>
         </nav>
       </div>
     </header>
 
-    <!-- MAIN VIEW 1: JOB FEED & HERO -->
-    <main id="feedView" class="flex-1">
-      <!-- Hero & Search Bar -->
+    <!-- Main Content Container -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
+      <!-- Admin Workspace Panel (Visible Only When Admin Is Logged In) -->
       <section
-        class="bg-gradient-to-b from-[#0F172A] to-[#1E293B] text-white pt-8 pb-12 px-4 sm:px-6 lg:px-8 border-b border-slate-200"
+        id="admin-panel"
+        class="hidden mb-8 rounded-2xl bg-white border-2 border-blue-600/20 shadow-lg p-5 sm:p-6 animate-fade-up"
       >
-        <div class="max-w-5xl mx-auto text-center">
-          <div
-            class="inline-flex flex-wrap justify-center items-center gap-2 mb-4"
-          >
-            <span
-              class="px-3 py-1 rounded-full text-xs font-medium bg-slate-800/90 text-sky-300 border border-slate-700"
-              >100% Direct Official Links</span
-            >
-            <span
-              class="px-3 py-1 rounded-full text-xs font-medium bg-slate-800/90 text-emerald-300 border border-slate-700"
-              >Zero Clickbait</span
-            >
-            <span
-              class="px-3 py-1 rounded-full text-xs font-medium bg-slate-800/90 text-amber-300 border border-slate-700"
-              >Updated Daily • Dec 2026</span
-            >
-          </div>
-          <h1
-            class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mb-3"
-          >
-            Latest Verified Job Openings & Direct Apply Links
-          </h1>
-          <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-7">
-            Read complete recruitment details, eligibility, vacancy tables, and
-            access direct official application portals & notification PDFs in
-            one click.
-          </p>
-
-          <!-- Search & Location Filter Bar -->
-          <div
-            class="bg-white p-2.5 sm:p-3 rounded-2xl shadow-xl max-w-4xl mx-auto flex flex-col sm:flex-row gap-2.5"
-          >
-            <div class="flex-1 relative flex items-center">
-              <svg
-                class="w-5 h-5 text-slate-400 absolute left-3.5 pointer-events-none"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                />
-              </svg>
-              <input
-                id="searchInput"
-                type="text"
-                oninput="renderJobs()"
-                placeholder="Search role, company, qualification (e.g., SSC, Infosys, TCS, B.Tech)..."
-                class="w-full pl-11 pr-4 py-3 rounded-xl text-sm text-slate-800 placeholder-slate-400 bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:bg-white transition"
-              />
-            </div>
-
-            <div class="sm:w-56 relative flex items-center">
-              <svg
-                class="w-5 h-5 text-slate-400 absolute left-3.5 pointer-events-none"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                />
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                />
-              </svg>
-              <select
-                id="locationFilter"
-                onchange="renderJobs()"
-                class="w-full pl-10 pr-8 py-3 rounded-xl text-sm text-slate-700 bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:bg-white transition appearance-none cursor-pointer"
-              >
-                <option value="All">All Locations</option>
-                <option value="Pan India">Pan India</option>
-                <option value="Bengaluru">Bengaluru</option>
-                <option value="Noida">Noida / Gurugram</option>
-                <option value="Pune">Pune / Hyderabad</option>
-              </select>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Job Listings Container -->
-      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
         <div
-          class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6"
+          class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100"
         >
           <div>
-            <h2
-              id="feedHeading"
-              class="text-lg sm:text-xl font-bold text-[#0F172A]"
-            >
-              All Latest Recruitment Notifications
-            </h2>
-            <p
-              id="jobCountLabel"
-              class="text-xs sm:text-sm text-slate-500 mt-0.5"
-            >
-              Loading openings...
-            </p>
-          </div>
-          <div
-            class="flex items-center gap-2 text-xs text-slate-500 bg-white px-3 py-2 rounded-xl border border-[#E2E8F0]"
-          >
             <span
-              class="w-2 h-2 rounded-full bg-[#059669] animate-pulse"
-            ></span>
-            <span>Click any post to view full eligibility & direct links</span>
-          </div>
-        </div>
-
-        <!-- Responsive Grid of Job Cards -->
-        <div id="jobsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <!-- Injected dynamically via JS -->
-        </div>
-
-        <!-- Empty State -->
-        <div
-          id="emptyState"
-          class="hidden bg-white rounded-2xl border border-[#E2E8F0] p-10 text-center max-w-lg mx-auto my-8"
-        >
-          <div
-            class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-4"
-          >
-            <svg
-              class="w-7 h-7"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
+              class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg"
             >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-              />
-            </svg>
+              ● Admin Publisher Console
+            </span>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-1">
+              Publish &amp; Manage Recruitment Notifications
+            </h2>
           </div>
-          <h3 class="text-base font-bold text-[#0F172A] mb-1">
-            No matching job notifications found
-          </h3>
-          <p class="text-sm text-slate-500 mb-4">
-            Try clearing your search filter or switching to "All Jobs".
-          </p>
-          <button
-            onclick="clearFilters()"
-            class="px-4 py-2 rounded-xl bg-[#2563EB] text-white text-sm font-semibold hover:bg-[#1D4ED8] transition"
-          >
-            Reset Filters
-          </button>
-        </div>
-      </section>
-    </main>
-
-    <!-- MAIN VIEW 2: FULL JOB DETAILS PAGE (STRUCTURED ARTICLE + DIRECT LINKS BOX) -->
-    <section
-      id="detailView"
-      class="hidden flex-1 py-6 sm:py-10 px-4 sm:px-6 lg:px-8"
-    >
-      <div class="max-w-4xl mx-auto">
-        <!-- Breadcrumb & Back Action -->
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-          <button
-            onclick="showFeedView()"
-            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-[#E2E8F0] text-sm font-semibold text-[#0F172A] hover:bg-slate-50 shadow-sm transition"
-          >
-            <svg
-              class="w-4 h-4"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M10 19l-7-7m0 0l7-7m-7 7h18"
-              />
-            </svg>
-            Back to All Jobs
-          </button>
           <div class="flex items-center gap-2">
             <button
-              onclick="copyPostShareLink()"
-              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-[#E2E8F0] text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-50 transition"
+              onclick="toggleJobForm()"
+              id="toggle-form-btn"
+              class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition"
             >
-              <svg
-                class="w-4 h-4 text-[#2563EB]"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"
-                />
-              </svg>
-              Share Post
+              + Post New Job
+            </button>
+            <button
+              onclick="adminLogout()"
+              class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 text-slate-700 text-sm font-semibold transition"
+            >
+              Logout
             </button>
           </div>
         </div>
 
-        <!-- Article Container -->
-        <article
-          id="detailContent"
-          class="bg-white rounded-2xl border border-[#E2E8F0] shadow-sm overflow-hidden"
-        >
-          <!-- Populated dynamically via JS -->
-        </article>
-      </div>
-    </section>
-
-    <!-- MODAL: ADMIN LOGIN (FIREBASE EMAIL/PASSWORD) -->
-    <div
-      id="adminLoginModal"
-      class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4"
-    >
-      <div
-        class="bg-white rounded-2xl border border-[#E2E8F0] shadow-2xl w-full max-w-sm overflow-hidden"
-      >
-        <div
-          class="bg-[#0F172A] text-white px-6 py-4 flex items-center justify-between"
-        >
-          <div>
-            <h3 class="text-base font-bold">Admin Portal Login</h3>
-            <p class="text-[11px] text-slate-400">
-              Authorized ApplyMarg Administrators Only
-            </p>
-          </div>
-          <button
-            onclick="closeAdminLoginModal()"
-            class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition"
-          >
-            <svg
-              class="w-5 h-5"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M6 18L18 6M6 6l12 12"
-              />
-            </svg>
-          </button>
-        </div>
-        <form onsubmit="handleAdminLogin(event)" class="p-6 space-y-4">
-          <div>
-            <label
-              class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-              >Admin Email</label
-            >
-            <input
-              id="adminEmail"
-              type="email"
-              required
-              placeholder="admin@applymarg.com"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-            />
-          </div>
-          <div>
-            <label
-              class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-              >Password</label
-            >
-            <input
-              id="adminPassword"
-              type="password"
-              required
-              placeholder="••••••••"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-            />
-          </div>
-          <p
-            id="loginErrorMsg"
-            class="hidden text-xs font-medium text-rose-600 bg-rose-50 border border-rose-200 px-3 py-2 rounded-lg"
-          ></p>
-          <button
-            type="submit"
-            id="loginSubmitBtn"
-            class="w-full py-2.5 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-semibold shadow-sm transition"
-          >
-            Sign In as Admin
-          </button>
-        </form>
-      </div>
-    </div>
-
-    <!-- MODAL: ADD NEW JOB POST (ADMIN ONLY) -->
-    <div
-      id="postModal"
-      class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto"
-    >
-      <div
-        class="bg-white rounded-2xl border border-[#E2E8F0] shadow-2xl w-full max-w-2xl my-8 overflow-hidden"
-      >
-        <div
-          class="bg-[#0F172A] text-white px-6 py-4 flex items-center justify-between"
-        >
-          <div>
-            <h3 class="text-lg font-bold">Publish New Job Post</h3>
-            <p class="text-xs text-slate-300">
-              Add complete recruitment details & direct official links to
-              ApplyMarg
-            </p>
-          </div>
-          <button
-            onclick="closePostModal()"
-            class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition"
-          >
-            <svg
-              class="w-5 h-5"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M6 18L18 6M6 6l12 12"
-              />
-            </svg>
-          </button>
-        </div>
-
+        <!-- New Job Submission Form -->
         <form
-          id="newJobForm"
-          onsubmit="handleCreateJob(event)"
-          class="p-6 space-y-4 max-h-[80vh] overflow-y-auto"
+          id="post-job-form"
+          onsubmit="handlePublishJob(event)"
+          class="hidden grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 sm:p-5 rounded-xl border border-slate-200"
         >
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="sm:col-span-2">
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Post / Job Title *</label
-              >
-              <input
-                required
-                name="title"
-                type="text"
-                placeholder="e.g., SSC CGL 2026 Combined Graduate Level Recruitment"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Post / Recruitment Title *</label
+            >
+            <input
+              name="title"
+              required
+              placeholder="e.g., SSC CGL 2026 Combined Graduate Level"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Organization / Department *</label
+            >
+            <input
+              name="org"
+              required
+              placeholder="e.g., Staff Selection Commission (SSC)"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Category *</label
+            >
+            <select
+              name="category"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            >
+              <option value="Govt / Sarkari">Govt / Sarkari</option>
+              <option value="IT & Corporate">IT &amp; Corporate</option>
+              <option value="Freshers">Freshers</option>
+              <option value="Internships">Internships</option>
+              <option value="Walk-in">Walk-in</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Job Location *</label
+            >
+            <input
+              name="location"
+              required
+              placeholder="e.g., All India / Bengaluru / Patna"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Qualification Summary *</label
+            >
+            <input
+              name="qualification"
+              required
+              placeholder="e.g., Bachelor's Degree / B.Tech / Any Graduate"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
             <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Organization / Company *</label
-              >
-              <input
-                required
-                name="organization"
-                type="text"
-                placeholder="e.g., Staff Selection Commission (SSC)"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Category *</label
-              >
-              <select
-                name="category"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              >
-                <option value="Govt / Sarkari">Govt / Sarkari</option>
-                <option value="IT & Corporate">IT & Corporate</option>
-                <option value="Freshers">Freshers</option>
-                <option value="Internships">Internships</option>
-                <option value="Walk-in">Walk-in</option>
-              </select>
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Location *</label
-              >
-              <input
-                required
-                name="location"
-                type="text"
-                placeholder="e.g., Pan India / Bengaluru"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
+              <label class="block text-xs font-bold text-slate-700 mb-1"
                 >Total Vacancies *</label
               >
               <input
+                name="totalVacancies"
                 required
-                name="vacancies"
-                type="text"
-                placeholder="e.g., 1,250 Posts"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+                placeholder="e.g., 14,582 Posts"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
               />
             </div>
-
             <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Qualification Summary *</label
-              >
-              <input
-                required
-                name="qualification"
-                type="text"
-                placeholder="e.g., B.E / B.Tech / Any Graduate"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Salary / Pay Scale *</label
-              >
-              <input
-                required
-                name="salary"
-                type="text"
-                placeholder="e.g., ₹44,900 – ₹1,42,400 (Level-7)"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Application Start Date *</label
-              >
-              <input
-                required
-                name="startDate"
-                type="text"
-                placeholder="e.g., 05 Dec 2026"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
+              <label class="block text-xs font-bold text-slate-700 mb-1"
                 >Last Date to Apply *</label
               >
               <input
-                required
                 name="lastDate"
-                type="text"
-                placeholder="e.g., 30 Dec 2026"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Exam / Drive Date</label
-              >
-              <input
-                name="examDate"
-                type="text"
-                placeholder="e.g., Jan / Feb 2027"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Age Limit *</label
-              >
-              <input
                 required
-                name="ageLimit"
-                type="text"
-                placeholder="e.g., 18 – 32 Years"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
+                placeholder="e.g., 28 Dec 2026"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
               />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >General / OBC / EWS Fee *</label
-              >
-              <input
-                required
-                name="feeGeneral"
-                type="text"
-                placeholder="e.g., ₹100 or ₹0 (Exempted)"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div>
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >SC / ST / Female / PwBD Fee *</label
-              >
-              <input
-                required
-                name="feeReserved"
-                type="text"
-                placeholder="e.g., ₹0 (No Fee)"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
-
-            <div class="sm:col-span-2">
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Overview & Notification Summary *</label
-              >
-              <textarea
-                required
-                name="overview"
-                rows="3"
-                placeholder="Write complete job description, eligibility requirements, and key instructions..."
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              ></textarea>
-            </div>
-
-            <div class="sm:col-span-2">
-              <label
-                class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1"
-                >Selection Process Steps (One per line)</label
-              >
-              <textarea
-                name="selectionSteps"
-                rows="2"
-                placeholder="Tier-I Computer Based Test&#10;Tier-II Examination & Skill Test&#10;Document Verification"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              ></textarea>
             </div>
           </div>
-
-          <!-- Direct Links Inputs -->
-          <div
-            class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3"
-          >
-            <p
-              class="text-xs font-bold text-[#0F172A] uppercase tracking-wider"
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Application Fee Details</label
             >
-              Important Direct Links (Displayed at Bottom of Post)
-            </p>
-            <div>
-              <label class="block text-xs font-semibold text-[#059669] mb-1"
-                >1. Direct Apply Online URL *</label
-              >
-              <input
-                required
-                name="applyUrl"
-                type="url"
-                placeholder="https://careers.example.com/apply"
-                class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#059669]"
-              />
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-[#D97706] mb-1"
-                >2. Official Notification PDF URL *</label
-              >
-              <input
-                required
-                name="notificationUrl"
-                type="url"
-                placeholder="https://example.com/notifications/advt-2026.pdf"
-                class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#D97706]"
-              />
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-[#2563EB] mb-1"
-                >3. Official Organization Website URL *</label
-              >
-              <input
-                required
-                name="websiteUrl"
-                type="url"
-                placeholder="https://www.example.com"
-                class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
-              />
-            </div>
+            <input
+              name="feeDetails"
+              placeholder="e.g., Gen/OBC: ₹100 | SC/ST/Female: ₹0 (Exempted)"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
           </div>
-
-          <div class="flex items-center justify-end gap-3 pt-2">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Age Limit Details</label
+            >
+            <input
+              name="ageLimit"
+              placeholder="e.g., 18 - 30 Years (Age relaxation as per rules)"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Direct Apply Online URL *</label
+            >
+            <input
+              name="applyLink"
+              type="url"
+              required
+              placeholder="https://..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Notification PDF URL</label
+            >
+            <input
+              name="notificationLink"
+              type="url"
+              placeholder="https://..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Official Website URL</label
+            >
+            <input
+              name="officialWebsite"
+              type="url"
+              placeholder="https://..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Selection Process</label
+            >
+            <input
+              name="selectionProcess"
+              placeholder="e.g., Tier-I CBT, Tier-II CBT & Document Verification"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Detailed Overview &amp; Instructions</label
+            >
+            <textarea
+              name="description"
+              rows="3"
+              placeholder="Enter key highlights, pay scale, exam pattern, or step-by-step instructions..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            ></textarea>
+          </div>
+          <div class="md:col-span-2 flex justify-end gap-2 pt-2">
             <button
               type="button"
-              onclick="closePostModal()"
-              class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+              onclick="toggleJobForm()"
+              class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-sm font-semibold"
             >
               Cancel
             </button>
             <button
               type="submit"
-              id="publishBtn"
-              class="px-5 py-2.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-sm font-semibold shadow-sm transition"
+              class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm"
             >
-              Publish Job Live
+              Publish Live Notification
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- LISTING VIEW -->
+      <div id="listing-view">
+        <!-- Status Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+          <div>
+            <h1
+              id="feed-heading"
+              class="text-lg sm:text-xl font-extrabold text-slate-900"
+            >
+              Latest Recruitment &amp; Job Notifications
+            </h1>
+            <p id="feed-subheading" class="text-xs sm:text-sm text-slate-500">
+              Showing verified openings with direct official apply portals
+            </p>
+          </div>
+          <span
+            id="job-count-pill"
+            class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-100 text-xs font-bold"
+          >
+            Loading...
+          </span>
+        </div>
+
+        <!-- Responsive Job Cards Grid -->
+        <div
+          id="jobs-grid"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"
+        >
+          <!-- Cards injected dynamically -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div
+          id="empty-state"
+          class="hidden text-center py-14 px-4 bg-white rounded-2xl border border-slate-200"
+        >
+          <div class="text-4xl mb-3">🔍</div>
+          <h3 class="text-base font-bold text-slate-900">
+            No matching notifications found
+          </h3>
+          <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+            Try clearing your search keyword or switching to "All Jobs" to view
+            all active openings.
+          </p>
+          <button
+            onclick="resetAllFilters()"
+            class="mt-4 px-4 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition"
+          >
+            Show All Notifications
+          </button>
+        </div>
+      </div>
+
+      <!-- DETAIL VIEW (Single Job Full Breakdown + Deep Link SEO) -->
+      <article id="detail-view" class="hidden animate-fade-up">
+        <!-- Top Breadcrumb & Share Action Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <button
+            onclick="closeJobDetail()"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-800 text-sm font-semibold shadow-2xs transition"
+          >
+            ← Back to All Jobs
+          </button>
+
+          <div class="flex items-center gap-2">
+            <button
+              onclick="shareCurrentJobWhatsApp()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition"
+            >
+              <span>📲</span> Share on WhatsApp
+            </button>
+            <button
+              onclick="copyCurrentJobLink()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-800 text-xs sm:text-sm font-semibold transition"
+            >
+              <span>🔗</span> Copy Link
+            </button>
+          </div>
+        </div>
+
+        <!-- Detail Card Container -->
+        <div
+          id="detail-content"
+          class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden"
+        >
+          <!-- Populated dynamically -->
+        </div>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+        <div
+          class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 border-b border-slate-100"
+        >
+          <div>
+            <div class="text-lg font-extrabold text-slate-900">
+              Apply<span class="text-blue-600">Marg</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-1 max-w-md">
+              Your trusted career guide for Government Sarkari notifications, IT
+              off-campus drives, fresher openings, and verified internships
+              across India.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button
+              onclick="selectCategory('Govt / Sarkari')"
+              class="text-xs font-medium text-slate-600 hover:text-blue-600 px-2.5 py-1.5 rounded-lg bg-slate-50"
+            >
+              Govt Jobs
+            </button>
+            <button
+              onclick="selectCategory('IT & Corporate')"
+              class="text-xs font-medium text-slate-600 hover:text-blue-600 px-2.5 py-1.5 rounded-lg bg-slate-50"
+            >
+              IT &amp; Tech
+            </button>
+            <button
+              onclick="selectCategory('Freshers')"
+              class="text-xs font-medium text-slate-600 hover:text-blue-600 px-2.5 py-1.5 rounded-lg bg-slate-50"
+            >
+              Freshers
+            </button>
+            <button
+              onclick="selectCategory('Internships')"
+              class="text-xs font-medium text-slate-600 hover:text-blue-600 px-2.5 py-1.5 rounded-lg bg-slate-50"
+            >
+              Internships
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500"
+        >
+          <p>
+            © 2026 ApplyMarg (applymarg.web.app). Always verify details on the
+            official recruitment portal before applying.
+          </p>
+          <button
+            onclick="openAdminModal()"
+            class="text-slate-500 hover:text-blue-600 font-semibold underline underline-offset-4"
+          >
+            Admin Portal
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Admin Login Modal -->
+    <div
+      id="admin-modal"
+      class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4"
+    >
+      <div
+        class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 animate-fade-up"
+      >
+        <div
+          class="flex items-center justify-between pb-3 mb-4 border-b border-slate-100"
+        >
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900">
+              ApplyMarg Admin Login
+            </h3>
+            <p class="text-xs text-slate-500">
+              Restricted to authorized recruitment publishers
+            </p>
+          </div>
+          <button
+            onclick="closeAdminModal()"
+            class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100"
+          >
+            ✕
+          </button>
+        </div>
+
+        <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Admin Email</label
+            >
+            <input
+              id="admin-email"
+              type="email"
+              required
+              placeholder="admin@applymarg.in"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Password</label
+            >
+            <input
+              id="admin-password"
+              type="password"
+              required
+              placeholder="••••••••"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:bg-white focus:border-blue-600 outline-none"
+            />
+          </div>
+          <p
+            id="admin-error-msg"
+            class="hidden text-xs font-semibold text-rose-600 bg-rose-50 border border-rose-200 rounded-xl px-3 py-2"
+          ></p>
+          <div class="flex justify-end gap-2 pt-2">
+            <button
+              type="button"
+              onclick="closeAdminModal()"
+              class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm"
+            >
+              Sign In
             </button>
           </div>
         </form>
       </div>
     </div>
 
-    <!-- MODAL: DELETE CONFIRMATION -->
-    <div
-      id="deleteConfirmModal"
-      class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4"
-    >
-      <div
-        class="bg-white rounded-2xl border border-[#E2E8F0] shadow-2xl w-full max-w-sm p-6 text-center"
-      >
-        <div
-          class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center mx-auto mb-3"
-        >
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"
-            />
-          </svg>
-        </div>
-        <h3 class="text-base font-bold text-[#0F172A] mb-1">
-          Delete Job Post?
-        </h3>
-        <p class="text-xs text-slate-500 mb-5">
-          This post will be permanently removed from the live ApplyMarg
-          database.
-        </p>
-        <div class="flex items-center justify-center gap-3">
-          <button
-            onclick="closeDeleteModal()"
-            class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-50"
-          >
-            Cancel
-          </button>
-          <button
-            onclick="confirmDeleteJob()"
-            id="confirmDeleteBtn"
-            class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold shadow-sm"
-          >
-            Yes, Delete
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Toast Notification -->
-    <div
-      id="toast"
-      class="hidden fixed bottom-5 right-5 z-50 bg-[#0F172A] text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700 text-sm font-medium flex items-center gap-2.5"
-    >
-      <span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
-      <span id="toastMessage">Action completed</span>
-    </div>
-
-    <!-- Footer -->
-    <footer
-      class="bg-[#0F172A] text-slate-300 border-t border-slate-800 mt-auto"
-    >
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div
-          class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800"
-        >
-          <div>
-            <div class="flex items-center gap-2.5 mb-3">
-              <div
-                class="w-8 h-8 rounded-lg bg-gradient-to-br from-[#2563EB] to-[#059669] flex items-center justify-center"
-              >
-                <svg
-                  class="w-4 h-4 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
-                  />
-                </svg>
-              </div>
-              <span class="text-lg font-extrabold text-white"
-                >Apply<span class="text-[#10B981]">Marg</span></span
-              >
-            </div>
-            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-              Direct Path to Your Next Career. ApplyMarg brings verified
-              Government, IT, Corporate, Off-Campus, and Internship
-              notifications with direct official links and zero clutter.
-            </p>
-          </div>
-
-          <div>
-            <h4
-              class="text-sm font-bold text-white uppercase tracking-wider mb-3"
-            >
-              Quick Job Categories
-            </h4>
-            <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
-              <li>
-                <button
-                  onclick="
-                    selectCategory('Govt / Sarkari');
-                    showFeedView();
-                  "
-                  class="hover:text-white transition"
-                >
-                  Govt / Sarkari Recruitment
-                </button>
-              </li>
-              <li>
-                <button
-                  onclick="
-                    selectCategory('IT & Corporate');
-                    showFeedView();
-                  "
-                  class="hover:text-white transition"
-                >
-                  IT & Corporate Drives
-                </button>
-              </li>
-              <li>
-                <button
-                  onclick="
-                    selectCategory('Freshers');
-                    showFeedView();
-                  "
-                  class="hover:text-white transition"
-                >
-                  Freshers & Off-Campus 2026
-                </button>
-              </li>
-              <li>
-                <button
-                  onclick="
-                    selectCategory('Internships');
-                    showFeedView();
-                  "
-                  class="hover:text-white transition"
-                >
-                  Paid Internships 2026
-                </button>
-              </li>
-              <li>
-                <button
-                  onclick="
-                    selectCategory('Walk-in');
-                    showFeedView();
-                  "
-                  class="hover:text-white transition"
-                >
-                  Walk-In Drives
-                </button>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4
-              class="text-sm font-bold text-white uppercase tracking-wider mb-3"
-            >
-              Important Disclaimer
-            </h4>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              ApplyMarg aggregates official recruitment notifications for
-              informational purposes and provides direct links to official
-              portals and PDFs. Candidates are advised to verify all details on
-              the official organization website before submitting any
-              application.
-            </p>
-          </div>
-        </div>
-
-        <div
-          class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400"
-        >
-          <p>© 2026 ApplyMarg. All Rights Reserved.</p>
-          <div class="flex items-center gap-4">
-            <span>Built for Fast, Transparent Career Discovery.</span>
-            <button
-              onclick="openAdminLoginModal()"
-              id="footerAdminBtn"
-              class="text-slate-500 hover:text-slate-300 transition underline-offset-2 hover:underline"
-            >
-              Admin Portal
-            </button>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Firebase SDKs & App Logic -->
+    <!-- Application Logic & Firebase Integration -->
     <script type="module">
-      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
       import {
         getAuth,
         signInWithEmailAndPassword,
         signOut,
         onAuthStateChanged,
-      } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+      } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
       import {
         getFirestore,
         collection,
         addDoc,
-        getDocs,
         deleteDoc,
         doc,
-        query,
-        orderBy,
+        onSnapshot,
         serverTimestamp,
-      } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+      } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-      // User's Embedded Firebase Configuration
-      const firebaseConfig = {
-        apiKey: "AIzaSyBjpXXOkzUFwl5ByPmiGApfKSuJjlRV_JY",
-        authDomain: "applymarg.firebaseapp.com",
-        projectId: "applymarg",
-        storageBucket: "applymarg.firebasestorage.app",
-        messagingSenderId: "645645045690",
-        appId: "1:645645045690:web:6cc4745c10f17edb37d83",
-        measurementId: "G-28K41RDD5H",
-      };
-
-      const app = initializeApp(firebaseConfig);
-      const auth = getAuth(app);
-      const db = getFirestore(app);
-
-      // 5 Comprehensive Sample Posts (1 across every single category)
+      // --- Curated Fallback / Initial Seed Notifications ---
       const SAMPLE_JOBS = [
         {
-          id: "sample-govt-1",
-          isSample: true,
-          title: "SSC CGL 2026 Combined Graduate Level Recruitment",
-          organization: "Staff Selection Commission (SSC)",
+          id: "ssc-cgl-2026",
+          title: "SSC CGL 2026 Combined Graduate Level Examination",
+          org: "Staff Selection Commission (SSC)",
           category: "Govt / Sarkari",
-          status: "NEW",
-          publishedDate: "04 Dec 2026",
-          startDate: "04 Dec 2026",
-          lastDate: "03 Jan 2027",
-          examDate: "Feb / March 2027 (Tier-I)",
-          location: "Pan India (Central Govt Ministries)",
-          vacancies: "17,727 Posts",
-          qualification:
-            "Bachelor’s Degree in Any Discipline from a Recognized University",
-          salary: "₹44,900 – ₹1,42,400 (Pay Level-4 to Level-8)",
+          location: "All India",
+          qualification: "Bachelor's Degree in Any Stream",
+          totalVacancies: "14,582 Posts",
+          postedDate: "2026-12-01",
+          lastDate: "28 Dec 2026",
+          lastDateISO: "2026-12-28",
+          feeDetails:
+            "General / OBC / EWS: ₹100 | SC / ST / PwBD / Female: ₹0 (Exempted)",
           ageLimit:
-            "18 – 32 Years (Post-wise; Age relaxation as per Govt rules)",
-          feeGeneral: "₹100 (Online via BHIM UPI / Net Banking / Card)",
-          feeReserved: "₹0 (Exempted for Women, SC, ST, PwBD & ESM)",
-          overview:
-            'Staff Selection Commission (SSC) has published the official notification for the Combined Graduate Level Examination (CGLE) 2026 to fill 17,727 Group "B" and Group "C" vacancies across various Central Government Ministries, Departments, and Organizations including ASO, Income Tax Inspector, Sub-Inspector (CBI), and Auditor.',
-          vacancyTable: [
+            "18 – 32 Years (Post-wise age limits & category relaxation applicable)",
+          selectionProcess:
+            "Tier-I Computer Based Exam, Tier-II Exam & Document Verification",
+          applyLink: "https://ssc.gov.in/",
+          notificationLink: "https://ssc.gov.in/",
+          officialWebsite: "https://ssc.gov.in/",
+          description:
+            "Staff Selection Commission (SSC) has released the notification for Combined Graduate Level (CGL) Recruitment 2026 for Group 'B' and Group 'C' posts across Central Government Ministries and Departments.",
+          vacanciesBreakdown: [
             {
-              postName:
-                "Assistant Section Officer (ASO) — CSS / MEA / Railways",
+              postName: "Assistant Section Officer (ASO) in CSS / MEA",
               total: "2,140",
-              qual: "Bachelor’s Degree in Any Stream",
+              qual: "Bachelor's Degree in Any Stream",
             },
             {
               postName: "Inspector of Income Tax / GST & Central Excise (CBIC)",
               total: "3,890",
-              qual: "Bachelor’s Degree from Recognized University",
+              qual: "Bachelor's Degree from Recognized University",
             },
             {
               postName:
                 "Sub-Inspector in CBI / NIA & Junior Statistical Officer",
               total: "1,420",
-              qual: "Bachelor’s Degree (60% in Maths in 12th for JSO)",
-            },
-            {
-              postName: "Auditor / Accountant / Tax Assistant (Group-C)",
-              total: "10,277",
-              qual: "Any Bachelor’s Degree + Data Entry Proficiency",
+              qual: "Bachelor's Degree (Statistics/Maths for JSO)",
             },
           ],
-          eligibilityPoints: [
-            "Must be a citizen of India and hold a valid Bachelor’s Degree on or before the cut-off date.",
-            "Final year graduation candidates may apply provisionally subject to result declaration before cut-off.",
-            "Age relaxation: +3 Years for OBC, +5 Years for SC/ST, and +10 Years for PwBD candidates.",
-          ],
-          selectionProcess: [
-            "Tier-I: Computer Based Examination (Qualifying — General Intelligence, Awareness, Quant & English)",
-            "Tier-II: Computer Based Examination (Paper-I Compulsory for all posts + DEST Typing Test)",
-            "Final Document Verification & Medical Examination by User Department",
-          ],
-          applyUrl: "https://ssc.gov.in/portal/apply-online",
-          notificationUrl:
-            "https://ssc.gov.in/api/attachment/uploads/Notice_CGLE_2026.pdf",
-          websiteUrl: "https://ssc.gov.in",
         },
         {
-          id: "sample-it-1",
-          isSample: true,
-          title: "Infosys Specialist Programmer & DSE Hiring 2026",
-          organization: "Infosys Limited",
+          id: "infosys-se-offcampus-2026",
+          title: "Infosys System Engineer Off-Campus Drive 2026",
+          org: "Infosys Limited",
           category: "IT & Corporate",
-          status: "NEW",
-          publishedDate: "05 Dec 2026",
-          startDate: "05 Dec 2026",
-          lastDate: "26 Dec 2026",
-          examDate: "08 Jan 2027 (Online Coding Test)",
-          location: "Bengaluru, Pune, Hyderabad, Noida, Bhubaneswar",
-          vacancies: "1,500+ Posts",
-          qualification:
-            "B.E / B.Tech / M.E / M.Tech / MCA / M.Sc (CS / IT / ECE)",
-          salary: "₹6.25 LPA (DSE) – ₹9.50 LPA (Specialist Programmer)",
-          ageLimit: "18 – 27 Years (as of Dec 2026)",
-          feeGeneral: "₹0 (No Registration or Exam Fee)",
-          feeReserved: "₹0 (Free for All Candidates)",
-          overview:
-            "Infosys is conducting an exclusive Off-Campus Recruitment Drive for Specialist Programmer (SP) and Digital Specialist Engineer (DSE) roles. Candidates with strong algorithmic problem-solving skills and full-stack software engineering fundamentals are invited to apply directly.",
-          vacancyTable: [
+          location: "Bengaluru, Pune, Hyderabad, Chennai",
+          qualification: "B.E / B.Tech / M.E / M.Tech / MCA / M.Sc (CS/IT)",
+          totalVacancies: "2,500+ Openings",
+          postedDate: "2026-12-03",
+          lastDate: "24 Dec 2026",
+          lastDateISO: "2026-12-24",
+          feeDetails: "No Application Fee (₹0)",
+          ageLimit: "2024, 2025 & 2026 Graduating Batches Eligible",
+          selectionProcess:
+            "Online Aptitude & Coding Assessment followed by Technical + HR Interview",
+          applyLink: "https://www.infosys.com/careers/",
+          notificationLink: "https://www.infosys.com/careers/",
+          officialWebsite: "https://www.infosys.com/",
+          description:
+            "Infosys is hiring engineering and computer science graduates for the System Engineer role across major Indian delivery centers. Package starts at ₹3.6 LPA with fast-track Specialist Programmer upgrade opportunities.",
+          vacanciesBreakdown: [
             {
-              postName: "Specialist Programmer (SP — L1/L2)",
-              total: "550",
-              qual: "B.E / B.Tech / M.Tech / MCA (Strong DSA & System Design)",
-            },
-            {
-              postName: "Digital Specialist Engineer (DSE)",
-              total: "950+",
-              qual: "B.E / B.Tech / M.Sc (CS/IT/ECE/EEE) with 60%+",
+              postName:
+                "System Engineer (Full Stack / Cloud / Enterprise Apps)",
+              total: "2,500+",
+              qual: "B.E / B.Tech / MCA / M.Sc (Min 60% throughout)",
             },
           ],
-          eligibilityPoints: [
-            "Minimum 60% or 6.0 CGPA throughout Class 10th, Class 12th, and Graduation/Post-Graduation.",
-            "All engineering branches eligible; CS, IT, ECE, and EEE candidates given preference.",
-            "Zero active backlogs at the time of online assessment and technical interview.",
-          ],
-          selectionProcess: [
-            "Round 1: Online DSA & Algorithmic Coding Assessment (3 Problems — 180 Minutes)",
-            "Round 2: Deep-Dive Technical & System Design Interview",
-            "Round 3: HR Discussion & Offer Letter Rollout",
-          ],
-          applyUrl: "https://www.infosys.com/careers/apply",
-          notificationUrl:
-            "https://www.infosys.com/careers/documents/SP-DSE-Hiring-2026.pdf",
-          websiteUrl: "https://www.infosys.com/careers",
         },
         {
-          id: "sample-fresher-1",
-          isSample: true,
-          title: "TCS NQT 2026 All-India Fresher Recruitment Drive",
-          organization: "Tata Consultancy Services (TCS)",
-          category: "Freshers",
-          status: "NEW",
-          publishedDate: "06 Dec 2026",
-          startDate: "06 Dec 2026",
+          id: "bpsc-73rd-cce-2026",
+          title: "BPSC 73rd Combined Competitive Examination (CCE)",
+          org: "Bihar Public Service Commission (BPSC)",
+          category: "Govt / Sarkari",
+          location: "Bihar",
+          qualification: "Graduate Degree from Recognized University",
+          totalVacancies: "1,950 Posts",
+          postedDate: "2026-12-04",
           lastDate: "30 Dec 2026",
-          examDate: "15 Jan 2027 Onwards",
-          location: "Pan India (All Major TCS Delivery Centers)",
-          vacancies: "4,000+ Posts",
-          qualification:
-            "B.E / B.Tech / M.E / M.Tech / MCA / M.Sc (2025 & 2026 Batch)",
-          salary: "₹3.36 LPA (Ninja) | ₹7.00 LPA (Digital) | ₹9.00 LPA (Prime)",
+          lastDateISO: "2026-12-30",
+          feeDetails:
+            "General / Other State: ₹600 | Bihar SC/ST/Female/PwBD: ₹150",
+          ageLimit:
+            "20 / 21 / 22 – 37 Years (Male) | Up to 40 Years (Female / BC / EBC)",
+          selectionProcess:
+            "Preliminary Exam (Objective), Mains Written Exam & Personality Test (Interview)",
+          applyLink: "https://bpsc.bihar.gov.in/",
+          notificationLink: "https://bpsc.bihar.gov.in/",
+          officialWebsite: "https://bpsc.bihar.gov.in/",
+          description:
+            "Bihar Public Service Commission invites online applications for Deputy Collector, DSP, Block Development Officer, Revenue Officer, and other State Civil Services posts.",
+          vacanciesBreakdown: [
+            {
+              postName: "Sub-Divisional Officer / Senior Deputy Collector",
+              total: "410",
+              qual: "Bachelor's Degree in Any Discipline",
+            },
+            {
+              postName: "Deputy Superintendent of Police (DSP)",
+              total: "185",
+              qual: "Bachelor's Degree + Physical Standards",
+            },
+            {
+              postName: "Revenue Officer & Block Panchayati Raj Officer",
+              total: "1,355",
+              qual: "Bachelor's Degree in Any Discipline",
+            },
+          ],
+        },
+        {
+          id: "tcs-nqt-fresher-2026",
+          title: "TCS National Qualifier Test (NQT) — Ninja & Digital Hiring",
+          org: "Tata Consultancy Services (TCS)",
+          category: "Freshers",
+          location: "Pan India (Mumbai, Delhi NCR, Kolkata, Bengaluru)",
+          qualification: "B.Tech / B.E / BCA / B.Sc / MCA (2025 & 2026 Batch)",
+          totalVacancies: "4,000+ Roles",
+          postedDate: "2026-12-05",
+          lastDate: "27 Dec 2026",
+          lastDateISO: "2026-12-27",
+          feeDetails: "Free Registration on TCS NextStep Portal",
           ageLimit: "18 – 28 Years",
-          feeGeneral: "₹0 (100% Free Official TCS Registration)",
-          feeReserved: "₹0 (No Fee for Any Category)",
-          overview:
-            "Tata Consultancy Services (TCS) has opened applications for the All-India TCS National Qualifier Test (NQT) Fresher Hiring Drive for 2025 and 2026 graduating batches. Based on integrated test performance, candidates will be shortlisted for Ninja, Digital, or Prime engineering tracks.",
-          vacancyTable: [
+          selectionProcess:
+            "TCS NQT Integrated Test (Foundation + Advanced Coding) & Panel Interview",
+          applyLink: "https://www.tcs.com/careers/india",
+          notificationLink: "https://www.tcs.com/careers/india",
+          officialWebsite: "https://www.tcs.com/",
+          description:
+            "TCS invites applications from fresh graduates for Ninja (₹3.36 LPA), Digital (₹7.0 LPA), and Prime (₹9.0 LPA) software engineering tracks.",
+          vacanciesBreakdown: [
             {
-              postName: "TCS Prime Software Engineer",
-              total: "600",
-              qual: "B.E / B.Tech / MCA (Top NQT Percentile + Advanced Coding)",
-            },
-            {
-              postName: "TCS Digital Systems Engineer",
-              total: "1,200",
-              qual: "B.E / B.Tech / M.Tech / MCA (60%+ Academics)",
-            },
-            {
-              postName: "TCS Ninja Graduate Trainee",
-              total: "2,200+",
-              qual: "B.E / B.Tech / M.Sc / MCA (2025 & 2026 Batch)",
+              postName: "Assistant System Engineer (Ninja / Digital / Prime)",
+              total: "4,000+",
+              qual: "B.E / B.Tech / MCA / M.Sc / BCA / B.Sc",
             },
           ],
-          eligibilityPoints: [
-            "Minimum aggregate of 60% or 6 CGPA in Class 10th, 12th, Diploma, UG, and PG.",
-            "Maximum 1 pending backlog allowed at the time of appearing for TCS NQT.",
-            "Overall academic gap must not exceed 24 months with valid documentation.",
-          ],
-          selectionProcess: [
-            "Step 1: Register on TCS NextStep Portal & generate CT/DT Reference ID",
-            "Step 2: In-Center Integrated NQT Exam (Part A: Foundation + Part B: Advanced Coding)",
-            "Step 3: Technical, Managerial & HR Panel Interview",
-          ],
-          applyUrl: "https://nextstep.tcs.com/campus/#/",
-          notificationUrl:
-            "https://www.tcs.com/careers/india/tcs-fresher-hiring-2026.pdf",
-          websiteUrl: "https://www.tcs.com/careers",
         },
         {
-          id: "sample-intern-1",
-          isSample: true,
-          title: "ISRO & AI Research Paid Summer-Winter Internship 2026",
-          organization: "Indian Space Research Organisation (ISRO) / NRSC",
+          id: "razorpay-sde-intern-2026",
+          title: "Software Engineering & QA Automation Internship (6 Months)",
+          org: "Razorpay Software Pvt Ltd",
           category: "Internships",
-          status: "Closing Soon",
-          publishedDate: "02 Dec 2026",
-          startDate: "02 Dec 2026",
+          location: "Bengaluru (Hybrid)",
+          qualification: "Pre-final / Final Year B.Tech / B.E / MCA Students",
+          totalVacancies: "45 Interns",
+          postedDate: "2026-12-06",
           lastDate: "22 Dec 2026",
-          examDate: "Merit & Shortlist Release: 02 Jan 2027",
-          location: "Bengaluru & Ahmedabad",
-          vacancies: "250 Seats",
-          qualification:
-            "B.E / B.Tech (CSE / IT / ECE / Aerospace) — 3rd & Final Year",
-          salary: "₹15,000 / Month Stipend + Official Completion Certificate",
-          ageLimit: "18 – 25 Years (Full-time enrolled students)",
-          feeGeneral: "₹0 (No Application Fee)",
-          feeReserved: "₹0 (No Application Fee)",
-          overview:
-            "ISRO centers invite applications from meritorious 3rd and 4th-year B.E./B.Tech students for a 12-to-16 week paid research internship in Satellite Image Processing, Artificial Intelligence, Geospatial Data Analytics, and Embedded Flight Software.",
-          vacancyTable: [
+          lastDateISO: "2026-12-22",
+          feeDetails: "No Fee | Stipend: ₹45,000 – ₹55,000 / Month",
+          ageLimit: "Graduating in 2026 or 2027",
+          selectionProcess:
+            "Resume Shortlist, DSA & Problem Solving Round, Hiring Manager Discussion",
+          applyLink: "https://razorpay.com/jobs/",
+          notificationLink: "https://razorpay.com/jobs/",
+          officialWebsite: "https://razorpay.com/",
+          description:
+            "Work directly with Razorpay's Payments & Checkout engineering pods. High-performing interns receive Pre-Placement Offers (PPO) for full-time SDE-1 roles.",
+          vacanciesBreakdown: [
             {
-              postName: "AI & Satellite Computer Vision Intern",
-              total: "110",
-              qual: "B.Tech CSE / AI-ML / IT (Min 7.5 CGPA)",
-            },
-            {
-              postName: "Embedded Systems & RF Telemetry Intern",
-              total: "85",
-              qual: "B.Tech ECE / EEE / Instrumentation (Min 7.5 CGPA)",
-            },
-            {
-              postName: "Geospatial Cloud & Backend Intern",
-              total: "55",
-              qual: "B.Tech / M.Sc Geoinformatics / CS",
+              postName: "SDE Intern (Backend / Frontend / QA Automation)",
+              total: "45",
+              qual: "Pursuing B.Tech / B.E / MCA with strong DSA & JS/Go/Java",
             },
           ],
-          eligibilityPoints: [
-            "Must be an Indian citizen currently enrolled in a regular B.E./B.Tech program in India.",
-            "Minimum aggregate of 75% or 7.5 CGPA up to the last declared semester.",
-            "No Objection Certificate (NOC) from the Head of Department / Training & Placement Cell required.",
-          ],
-          selectionProcess: [
-            "Stage 1: Academic Merit Screening (CGPA & Statement of Purpose)",
-            "Stage 2: Short Online Technical Interaction with Project Scientist",
-            "Stage 3: Final Allotment & Joining at Bengaluru / Ahmedabad Center",
-          ],
-          applyUrl: "https://www.isro.gov.in/Internship_And_Projects.html",
-          notificationUrl:
-            "https://www.isro.gov.in/media_isro/pdf/Student_Internship_Guidelines_2026.pdf",
-          websiteUrl: "https://www.isro.gov.in",
         },
         {
-          id: "sample-walkin-1",
-          isSample: true,
-          title:
-            "Wipro & HCLTech Mega Walk-In Drive for Associate & QA Engineers",
-          organization: "HCLTech & Wipro Recruitment Consortium",
+          id: "hcl-walkin-noida-2026",
+          title: "HCLTech Mega Walk-in Drive — Cloud Support & Service Desk",
+          org: "HCL Technologies",
           category: "Walk-in",
-          status: "Closing Soon",
-          publishedDate: "05 Dec 2026",
-          startDate: "12 Dec 2026 (9:30 AM)",
-          lastDate: "14 Dec 2026 (Walk-In Window)",
-          examDate: "12–14 Dec 2026 (Direct Face-to-Face Interviews)",
-          location: "Noida (Sector-126) & Gurugram (Cyber City)",
-          vacancies: "650 Posts",
-          qualification:
-            "B.Tech / BCA / B.Sc (CS/IT) / MCA / Any Graduate (0–2 Yrs Exp)",
-          salary: "₹3.50 LPA – ₹5.50 LPA (Immediate Joiners Preferred)",
-          ageLimit: "18 – 30 Years",
-          feeGeneral: "₹0 (Direct Walk-In — No Charges)",
-          feeReserved: "₹0 (Free Entry with Pre-Registration Pass)",
-          overview:
-            "A joint Mega Walk-In Hiring Drive is being organized in Noida and Gurugram for Software Support Associates, QA Automation Testers, and Cloud Operations Analysts. Freshers (2024–2026) and candidates with up to 2 years of experience can attend directly with updated resumes.",
-          vacancyTable: [
+          location: "Noida Sector-126 & Chennai",
+          qualification: "Any Graduate / B.Tech / BCA / B.Sc (0–2 Years Exp)",
+          totalVacancies: "320 Posts",
+          postedDate: "2026-12-07",
+          lastDate: "19 Dec 2026 (Walk-in Date)",
+          lastDateISO: "2026-12-19",
+          feeDetails: "Free Walk-in Interview (Carry 2 Resumes & Govt ID)",
+          ageLimit: "19 – 30 Years",
+          selectionProcess:
+            "Direct Walk-in Screening, Communication Assessment & Technical Round",
+          applyLink: "https://www.hcltech.com/careers",
+          notificationLink: "https://www.hcltech.com/careers",
+          officialWebsite: "https://www.hcltech.com/",
+          description:
+            "HCLTech is conducting direct walk-in interviews for IT Service Desk, Linux/Windows Server Administration, and Cloud Support Engineers.",
+          vacanciesBreakdown: [
             {
-              postName: "QA Automation & Manual Test Engineer",
-              total: "280",
-              qual: "B.Tech / BCA / MCA (Knowledge of Java/Python/Selenium)",
-            },
-            {
-              postName: "Associate Cloud & Service Desk Engineer",
-              total: "370",
-              qual: "Any Graduate / B.Sc / B.Tech (Good Communication)",
+              postName:
+                "Analyst / Senior Analyst — IT Infrastructure & Cloud Support",
+              total: "320",
+              qual: "Any Graduate with strong English communication & basic networking",
             },
           ],
-          eligibilityPoints: [
-            "Freshers from 2024, 2025, 2026 batches or experienced professionals up to 24 months.",
-            "Willingness to work in rotational/hybrid shifts in Noida or Gurugram.",
-            "Carry 2 copies of updated resume, Government Photo ID, and semester mark sheets.",
-          ],
-          selectionProcess: [
-            "Step 1: On-Spot Gate Pass Verification & 30-Min Aptitude/Technical Screening",
-            "Step 2: Face-to-Face Technical Panel Interview",
-            "Step 3: Same-Day HR Discussion & Letter of Intent (LOI)",
-          ],
-          applyUrl: "https://www.hcltech.com/careers/walk-in-drives-india",
-          notificationUrl:
-            "https://www.hcltech.com/sites/default/files/Noida-Gurugram-Walkin-2026.pdf",
-          websiteUrl: "https://www.hcltech.com/careers",
         },
       ];
 
-      let firestoreJobs = [];
+      // --- State Management ---
       let allJobs = [...SAMPLE_JOBS];
-      let selectedCategory = "All Jobs";
-      let currentDetailJob = null;
-      let isAdmin = false;
-      let pendingDeleteId = null;
+      let activeCategory = "All Jobs";
+      let searchQuery = "";
+      let activeJobId = null;
+      let currentAdminUser = null;
+      let db = null;
+      let auth = null;
 
-      // Monitor Admin Authentication State
-      onAuthStateChanged(auth, (user) => {
-        isAdmin = !!user;
-        const adminNav = document.getElementById("adminNavControls");
-        const footerBtn = document.getElementById("footerAdminBtn");
-        if (isAdmin) {
-          adminNav.classList.remove("hidden");
-          footerBtn.textContent = "Admin Logged In";
-        } else {
-          adminNav.classList.add("hidden");
-          footerBtn.textContent = "Admin Portal";
-        }
-        renderJobs();
-      });
+      // --- Optional Firebase Initialization (Connects automatically if config is provided) ---
+      try {
+        const firebaseConfig =
+          typeof __firebase_config !== "undefined"
+            ? JSON.parse(__firebase_config)
+            : null;
 
-      // Fetch Live Jobs from Firestore & Merge with Category Samples
-      async function fetchJobs() {
-        try {
-          const q = query(collection(db, "jobs"), orderBy("createdAt", "desc"));
-          const snapshot = await getDocs(q);
-          const fetched = [];
-          snapshot.forEach((docSnap) => {
-            fetched.push({
-              id: docSnap.id,
-              isSample: false,
-              ...docSnap.data(),
-            });
+        if (firebaseConfig && firebaseConfig.apiKey) {
+          const app = initializeApp(firebaseConfig);
+          auth = getAuth(app);
+          db = getFirestore(app);
+          const appId =
+            typeof __app_id !== "undefined" ? __app_id : "applymarg";
+
+          onAuthStateChanged(auth, (user) => {
+            currentAdminUser = user && !user.isAnonymous ? user : null;
+            updateAdminUIState();
           });
-          firestoreJobs = fetched;
-        } catch (err) {
-          console.warn(
-            "Firestore fetch notice (showing starter posts):",
-            err.message,
+
+          const jobsCol = collection(
+            db,
+            "artifacts",
+            appId,
+            "public",
+            "data",
+            "jobs",
           );
-          firestoreJobs = [];
+          onSnapshot(
+            jobsCol,
+            (snapshot) => {
+              const liveJobs = [];
+              snapshot.forEach((docSnap) => {
+                liveJobs.push({
+                  id: docSnap.id,
+                  ...docSnap.data(),
+                  isLiveDoc: true,
+                });
+              });
+              allJobs = [...liveJobs, ...SAMPLE_JOBS];
+              renderCurrentView();
+            },
+            (err) => {
+              console.warn("Firestore listener fallback active:", err.message);
+            },
+          );
         }
-        // Show live Firestore posts at the top, followed by the 5 rich category posts
-        allJobs = [...firestoreJobs, ...SAMPLE_JOBS];
-        renderJobs();
+      } catch (err) {
+        console.warn("Running in standalone mode:", err.message);
       }
-      // Category Selection (Closes Detail View and jumps straight to filtered category list)
-      window.selectCategory = function (cat) {
-        selectedCategory = cat;
-        window.showFeedView();
-        document.querySelectorAll(".cat-tab").forEach((btn) => {
-          if (btn.dataset.cat === selectedCategory) {
-            btn.className =
-              "cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors bg-[#2563EB] text-white shadow-sm";
-          } else {
-            btn.className =
-              "cat-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors text-slate-300 hover:bg-slate-800 hover:text-white";
-          }
-        });
-        renderJobs();
-      };
 
-      window.clearFilters = function () {
-        selectedCategory = "All Jobs";
-        document.getElementById("searchInput").value = "";
-        document.getElementById("locationFilter").value = "All";
-        window.selectCategory("All Jobs");
-      };
+      // --- Toast Helper ---
+      function showToast(msg, isError = false) {
+        const banner = document.getElementById("toast-banner");
+        const icon = document.getElementById("toast-icon");
+        const text = document.getElementById("toast-message");
+        text.textContent = msg;
+        icon.textContent = isError ? "!" : "✓";
+        icon.className = isError
+          ? "text-rose-400 font-bold"
+          : "text-emerald-400 font-bold";
+        banner.classList.remove("hidden");
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(
+          () => banner.classList.add("hidden"),
+          3200,
+        );
+      }
 
-      // Render Job Feed Cards
-      window.renderJobs = function () {
-        const searchQuery = document
-          .getElementById("searchInput")
-          .value.trim()
-          .toLowerCase();
-        const locFilter = document.getElementById("locationFilter").value;
-        const grid = document.getElementById("jobsGrid");
-        const emptyState = document.getElementById("emptyState");
-        const feedHeading = document.getElementById("feedHeading");
-        const jobCountLabel = document.getElementById("jobCountLabel");
+      // --- Dynamic SEO & Google Jobs JSON-LD Schema ---
+      function updateJobSEO(job) {
+        const schemaEl = document.getElementById("job-schema-ld");
+        if (!job) {
+          document.title =
+            "ApplyMarg — Latest Govt Jobs, Sarkari Result, IT & Fresher Walk-in Drives 2026";
+          if (schemaEl) schemaEl.textContent = "{}";
+          return;
+        }
 
+        document.title = `${job.title} — Eligibility, Dates & Apply Link | ApplyMarg`;
+
+        const schemaData = {
+          "@context": "https://schema.org/",
+          "@type": "JobPosting",
+          title: job.title || "",
+          description: `${job.title} recruitment at ${job.org}. Qualification: ${job.qualification}. Location: ${job.location}.`,
+          datePosted: job.postedDate || "2026-12-07",
+          validThrough: job.lastDateISO || "2026-12-31",
+          employmentType:
+            job.category === "Internships" ? "INTERN" : "FULL_TIME",
+          hiringOrganization: {
+            "@type": "Organization",
+            name: job.org || "ApplyMarg Listed Employer",
+          },
+          jobLocation: {
+            "@type": "Place",
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: job.location || "India",
+              addressCountry: "IN",
+            },
+          },
+        };
+
+        if (schemaEl) {
+          schemaEl.textContent = JSON.stringify(schemaData);
+        }
+      }
+
+      // --- Category Styling Badge Helper ---
+      function getCategoryBadgeClasses(category) {
+        switch (category) {
+          case "Govt / Sarkari":
+            return "bg-indigo-50 text-indigo-700 border-indigo-200";
+          case "IT & Corporate":
+            return "bg-sky-50 text-sky-700 border-sky-200";
+          case "Freshers":
+            return "bg-emerald-50 text-emerald-700 border-emerald-200";
+          case "Internships":
+            return "bg-amber-50 text-amber-800 border-amber-200";
+          case "Walk-in":
+            return "bg-rose-50 text-rose-700 border-rose-200";
+          default:
+            return "bg-slate-100 text-slate-700 border-slate-200";
+        }
+      }
+
+      // --- Render Jobs Grid ---
+      function renderJobsGrid() {
+        const grid = document.getElementById("jobs-grid");
+        const emptyState = document.getElementById("empty-state");
+        const countPill = document.getElementById("job-count-pill");
+        const heading = document.getElementById("feed-heading");
+
+        const q = searchQuery.trim().toLowerCase();
         const filtered = allJobs.filter((job) => {
           const matchesCat =
-            selectedCategory === "All Jobs" ||
-            job.category === selectedCategory;
-          const matchesLoc =
-            locFilter === "All" ||
-            (job.location &&
-              job.location
+            activeCategory === "All Jobs" || job.category === activeCategory;
+          const matchesSearch =
+            !q ||
+            [
+              job.title,
+              job.org,
+              job.location,
+              job.qualification,
+              job.category,
+            ].some((field) =>
+              String(field || "")
                 .toLowerCase()
-                .includes(locFilter.split(" ")[0].toLowerCase()));
-          const matchesQuery =
-            !searchQuery ||
-            (job.title && job.title.toLowerCase().includes(searchQuery)) ||
-            (job.organization &&
-              job.organization.toLowerCase().includes(searchQuery)) ||
-            (job.qualification &&
-              job.qualification.toLowerCase().includes(searchQuery)) ||
-            (job.location && job.location.toLowerCase().includes(searchQuery));
-          return matchesCat && matchesLoc && matchesQuery;
+                .includes(q),
+            );
+          return matchesCat && matchesSearch;
         });
 
-        feedHeading.textContent =
-          selectedCategory === "All Jobs"
-            ? "All Latest Recruitment Notifications"
-            : `${selectedCategory} — Latest Openings`;
-        jobCountLabel.textContent = `Showing ${filtered.length} verified ${filtered.length === 1 ? "opening" : "openings"}`;
+        heading.textContent =
+          activeCategory === "All Jobs"
+            ? "Latest Recruitment & Job Notifications"
+            : `${activeCategory} Notifications`;
+        countPill.textContent = `${filtered.length} Active ${filtered.length === 1 ? "Opening" : "Openings"}`;
 
         if (filtered.length === 0) {
           grid.innerHTML = "";
@@ -1426,488 +1066,498 @@
 
         emptyState.classList.add("hidden");
         grid.innerHTML = filtered
-          .map((job) => {
-            const statusBadge =
-              job.status === "Closing Soon"
-                ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-[#D97706] border border-amber-200">Closing Soon</span>`
-                : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-[#059669] border border-emerald-200">NEW</span>`;
-
-            const adminDeleteBtn =
-              isAdmin && !job.isSample
-                ? `<button onclick="event.stopPropagation(); openDeleteModal('${job.id}')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white text-xs font-semibold transition">Delete</button>`
-                : "";
-
-            return `
-          <div onclick="openJobDetail('${job.id}')" class="group bg-white rounded-2xl border border-[#E2E8F0] hover:border-[#2563EB] p-5 sm:p-6 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col justify-between">
-            <div>
-              <!-- Top Badges -->
-              <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-blue-50 text-[#2563EB]">
-                  ${escapeHtml(job.category)}
-                </span>
-                <div class="flex items-center gap-2">
-                  <span class="text-xs text-slate-400">${escapeHtml(job.publishedDate || "Recent")}</span>
-                  ${statusBadge}
-                  ${adminDeleteBtn}
-                </div>
-              </div>
-
-              <!-- Title & Organization -->
-              <h3 class="text-base sm:text-lg font-bold text-[#0F172A] group-hover:text-[#2563EB] transition-colors leading-snug mb-1.5">
-                ${escapeHtml(job.title)}
-              </h3>
-              <p class="text-sm font-semibold text-slate-600 mb-4 flex items-center gap-1.5">
-                <svg class="w-4 h-4 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
-                <span>${escapeHtml(job.organization)}</span>
-              </p>
-
-              <!-- Key Meta Grid -->
-              <div class="grid grid-cols-2 gap-2.5 text-xs bg-slate-50 p-3 rounded-xl border border-slate-100 mb-4">
-                <div>
-                  <span class="text-slate-400 block">Total Vacancies</span>
-                  <span class="font-bold text-[#0F172A]">${escapeHtml(job.vacancies)}</span>
-                </div>
-                <div>
-                  <span class="text-slate-400 block">Last Date to Apply</span>
-                  <span class="font-bold text-[#D97706]">${escapeHtml(job.lastDate)}</span>
-                </div>
-                <div class="col-span-2">
-                  <span class="text-slate-400 block">Qualification</span>
-                  <span class="font-medium text-slate-700 line-clamp-1">${escapeHtml(job.qualification)}</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card Footer CTA -->
-            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
-              <span class="text-xs text-slate-500 truncate max-w-[55%]">📍 ${escapeHtml(job.location)}</span>
-              <span class="inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-[#2563EB] group-hover:translate-x-0.5 transition-transform">
-                Full Details & Links
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+          .map(
+            (job) => `
+        <article class="group bg-white rounded-2xl border border-slate-200/90 hover:border-blue-400 p-5 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-lg border text-xs font-bold ${getCategoryBadgeClasses(job.category)}">
+                ${escapeHtml(job.category)}
+              </span>
+              <span class="text-xs font-semibold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-lg">
+                Last Date: ${escapeHtml(job.lastDate)}
               </span>
             </div>
+
+            <p class="text-xs font-bold uppercase tracking-wide text-slate-500 mb-1">
+              ${escapeHtml(job.org)}
+            </p>
+            <h2 class="text-base font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug mb-3">
+              <button onclick="openJobDetail('${escapeHtml(job.id)}')" class="text-left focus:outline-none">
+                ${escapeHtml(job.title)}
+              </button>
+            </h2>
+
+            <div class="space-y-1.5 text-xs text-slate-600 bg-slate-50/80 p-3 rounded-xl border border-slate-100 mb-4">
+              <div class="flex items-start gap-2">
+                <span class="font-bold text-slate-800 shrink-0">🎓 Qual:</span>
+                <span>${escapeHtml(job.qualification)}</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="font-bold text-slate-800 shrink-0">👥 Posts:</span>
+                <span>${escapeHtml(job.totalVacancies)}</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="font-bold text-slate-800 shrink-0">📍 Location:</span>
+                <span>${escapeHtml(job.location)}</span>
+              </div>
+            </div>
           </div>
-        `;
-          })
-          .join("");
-      };
 
-      // Open Detailed Job Blog View (Restored Original Structured Layout)
-      window.openJobDetail = function (jobId) {
-        const job = allJobs.find((j) => j.id === jobId);
-        if (!job) return;
-        currentDetailJob = job;
-
-        const eligibilityHtml = (
-          job.eligibilityPoints || [
-            `Essential Qualification: ${job.qualification}`,
-            "Candidates must submit their online application before the closing date.",
-            "Refer to the official notification PDF for complete relaxation & reservation norms.",
-          ]
-        )
-          .map(
-            (pt) =>
-              `<li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-[#2563EB] mt-2 shrink-0"></span><span>${escapeHtml(pt)}</span></li>`,
-          )
-          .join("");
-
-        const selectionHtml = (
-          job.selectionProcess || [
-            "Online Application & Screening",
-            "Written Examination / Technical Assessment & Interview",
-            "Final Document Verification",
-          ]
-        )
-          .map(
-            (st, idx) =>
-              `<li class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-emerald-100 text-[#059669] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span><span>${escapeHtml(st)}</span></li>`,
-          )
-          .join("");
-
-        const tableRowsHtml = (
-          job.vacancyTable && job.vacancyTable.length > 0
-            ? job.vacancyTable
-            : [
-                {
-                  postName: job.title,
-                  total: job.vacancies,
-                  qual: job.qualification,
-                },
-              ]
-        )
-          .map(
-            (row) => `
-        <tr class="border-b border-slate-200 last:border-0 hover:bg-slate-50/70">
-          <td class="py-3 px-4 font-semibold text-[#0F172A]">${escapeHtml(row.postName)}</td>
-          <td class="py-3 px-4 font-bold text-[#2563EB]">${escapeHtml(row.total)}</td>
-          <td class="py-3 px-4 text-slate-600">${escapeHtml(row.qual)}</td>
-        </tr>
+          <div class="flex items-center gap-2 pt-1">
+            <button
+              onclick="openJobDetail('${escapeHtml(job.id)}')"
+              class="flex-1 py-2.5 px-4 rounded-xl bg-slate-900 group-hover:bg-blue-600 text-white text-xs sm:text-sm font-bold transition-colors text-center"
+            >
+              Full Details &amp; Links →
+            </button>
+            ${
+              currentAdminUser
+                ? `
+              <button
+                onclick="deleteJob('${escapeHtml(job.id)}', ${Boolean(job.isLiveDoc)})"
+                class="p-2.5 rounded-xl bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white border border-rose-200 text-xs font-bold transition"
+                title="Delete job"
+              >🗑</button>
+            `
+                : ""
+            }
+          </div>
+        </article>
       `,
           )
           .join("");
+      }
 
-        document.getElementById("detailContent").innerHTML = `
-        <!-- Article Top Header Banner -->
-        <div class="bg-[#0F172A] text-white p-6 sm:p-8">
+      // --- Render Single Job Detail View ---
+      function renderJobDetail(jobId) {
+        const job = allJobs.find((j) => String(j.id) === String(jobId));
+        if (!job) {
+          closeJobDetail(false);
+          return;
+        }
+
+        activeJobId = job.id;
+        document.getElementById("listing-view").classList.add("hidden");
+        document.getElementById("detail-view").classList.remove("hidden");
+        updateJobSEO(job);
+
+        const breakdownRows =
+          job.vacanciesBreakdown && job.vacanciesBreakdown.length > 0
+            ? job.vacanciesBreakdown
+            : [
+                {
+                  postName: job.title,
+                  total: job.totalVacancies,
+                  qual: job.qualification,
+                },
+              ];
+
+        document.getElementById("detail-content").innerHTML = `
+        <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-blue-950 text-white p-6 sm:p-8">
           <div class="flex flex-wrap items-center gap-2 mb-3">
-            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-[#2563EB] text-white">${escapeHtml(job.category)}</span>
-            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Verified Direct Links</span>
-            <span class="text-xs text-slate-400 ml-auto">Posted on: ${escapeHtml(job.publishedDate || "Dec 2026")}</span>
+            <span class="px-3 py-1 rounded-lg text-xs font-bold bg-white/15 backdrop-blur-xs text-white border border-white/20">
+              ${escapeHtml(job.category)}
+            </span>
+            <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
+              ● Active Notification
+            </span>
           </div>
-          <h1 class="text-xl sm:text-3xl font-extrabold leading-tight mb-2">${escapeHtml(job.title)}</h1>
-          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-sky-300 font-semibold">
-            <span>${escapeHtml(job.organization)}</span>
-            <span class="text-slate-500">•</span>
-            <span class="text-slate-300 font-normal">📍 ${escapeHtml(job.location)}</span>
-          </div>
+          <h1 class="text-xl sm:text-2xl md:text-3xl font-extrabold leading-tight">
+            ${escapeHtml(job.title)}
+          </h1>
+          <p class="text-sm sm:text-base text-slate-300 font-medium mt-2">
+            ${escapeHtml(job.org)} • 📍 ${escapeHtml(job.location)}
+          </p>
         </div>
 
-        <!-- Quick Highlights Summary Strip -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 sm:p-6 bg-slate-50 border-b border-[#E2E8F0] text-xs sm:text-sm">
-          <div>
-            <span class="text-slate-400 block text-xs">Total Vacancies</span>
-            <span class="font-bold text-[#0F172A]">${escapeHtml(job.vacancies)}</span>
+        <div class="p-5 sm:p-8 space-y-6">
+          <!-- Key Highlights Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="text-xs font-bold text-slate-500 uppercase">Total Vacancies</div>
+              <div class="text-base font-extrabold text-slate-900 mt-1">${escapeHtml(job.totalVacancies)}</div>
+            </div>
+            <div class="p-4 rounded-xl bg-rose-50/70 border border-rose-200/80">
+              <div class="text-xs font-bold text-rose-700 uppercase">Last Date to Apply</div>
+              <div class="text-base font-extrabold text-rose-900 mt-1">${escapeHtml(job.lastDate)}</div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="text-xs font-bold text-slate-500 uppercase">Eligibility</div>
+              <div class="text-sm font-bold text-slate-900 mt-1">${escapeHtml(job.qualification)}</div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="text-xs font-bold text-slate-500 uppercase">Job Location</div>
+              <div class="text-sm font-bold text-slate-900 mt-1">${escapeHtml(job.location)}</div>
+            </div>
           </div>
-          <div>
-            <span class="text-slate-400 block text-xs">Last Date to Apply</span>
-            <span class="font-bold text-[#D97706]">${escapeHtml(job.lastDate)}</span>
-          </div>
-          <div>
-            <span class="text-slate-400 block text-xs">Salary / Pay Scale</span>
-            <span class="font-bold text-[#059669]">${escapeHtml(job.salary || "As per Norms")}</span>
-          </div>
-          <div>
-            <span class="text-slate-400 block text-xs">Age Limit</span>
-            <span class="font-bold text-[#0F172A]">${escapeHtml(job.ageLimit || "18 – 32 Years")}</span>
-          </div>
-        </div>
 
-        <!-- Full Blog Content Body -->
-        <div class="p-6 sm:p-8 space-y-8">
-          <!-- 1. Short Overview -->
+          <!-- Overview -->
           <div>
-            <h2 class="text-lg font-bold text-[#0F172A] mb-2.5 flex items-center gap-2">
-              <span class="w-1.5 h-5 rounded-full bg-[#2563EB]"></span>
-              Short Overview & Notification Summary
-            </h2>
-            <p class="text-sm sm:text-base text-slate-600 leading-relaxed whitespace-pre-line">
-              ${escapeHtml(job.overview)}
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-2">Recruitment Overview</h2>
+            <p class="text-sm text-slate-700 leading-relaxed bg-slate-50/70 p-4 rounded-xl border border-slate-100">
+              ${escapeHtml(job.description || "Interested and eligible candidates can read the complete official notification and submit their online application before the closing date.")}
             </p>
           </div>
 
-          <!-- 2. Important Dates & Application Fee (2-Column Structured Cards) -->
+          <!-- Fee, Age Limit & Selection Process -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div class="rounded-2xl border border-[#E2E8F0] p-5 bg-white">
-              <h3 class="text-sm font-bold text-[#0F172A] uppercase tracking-wider mb-3 pb-2 border-b border-slate-100 flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#2563EB]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
-                Important Dates
-              </h3>
-              <ul class="space-y-2.5 text-sm">
-                <li class="flex justify-between gap-2"><span class="text-slate-500">Application Begin:</span> <span class="font-semibold text-[#0F172A]">${escapeHtml(job.startDate || job.publishedDate)}</span></li>
-                <li class="flex justify-between gap-2"><span class="text-slate-500">Last Date to Apply:</span> <span class="font-bold text-[#D97706]">${escapeHtml(job.lastDate)}</span></li>
-                <li class="flex justify-between gap-2"><span class="text-slate-500">Fee Payment Last Date:</span> <span class="font-semibold text-[#0F172A]">${escapeHtml(job.lastDate)}</span></li>
-                <li class="flex justify-between gap-2"><span class="text-slate-500">Exam / Drive Date:</span> <span class="font-semibold text-[#059669]">${escapeHtml(job.examDate || "Notified Soon")}</span></li>
-              </ul>
+            <div class="p-4 rounded-xl border border-slate-200 bg-white">
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">💳 Application Fee</h3>
+              <p class="text-xs sm:text-sm text-slate-700">${escapeHtml(job.feeDetails || "Refer to official notification PDF")}</p>
             </div>
-
-            <div class="rounded-2xl border border-[#E2E8F0] p-5 bg-white">
-              <h3 class="text-sm font-bold text-[#0F172A] uppercase tracking-wider mb-3 pb-2 border-b border-slate-100 flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#059669]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
-                Application Fee & Age Criteria
-              </h3>
-              <ul class="space-y-2.5 text-sm">
-                <li class="flex justify-between gap-2"><span class="text-slate-500">General / OBC / EWS:</span> <span class="font-semibold text-[#0F172A] text-right">${escapeHtml(job.feeGeneral || "₹0")}</span></li>
-                <li class="flex justify-between gap-2"><span class="text-slate-500">SC / ST / Female / PwBD:</span> <span class="font-semibold text-[#059669] text-right">${escapeHtml(job.feeReserved || "₹0 (Exempted)")}</span></li>
-                <li class="pt-1 border-t border-slate-100"><span class="text-slate-500 block text-xs">Age Limit Criteria:</span> <span class="font-semibold text-[#0F172A]">${escapeHtml(job.ageLimit || "As per official rules")}</span></li>
-              </ul>
+            <div class="p-4 rounded-xl border border-slate-200 bg-white">
+              <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">🎂 Age Limit &amp; Batch</h3>
+              <p class="text-xs sm:text-sm text-slate-700">${escapeHtml(job.ageLimit || "As per official recruitment rules")}</p>
             </div>
           </div>
 
-          <!-- 3. Vacancy Details & Eligibility Breakdown Table -->
+          <div class="p-4 rounded-xl border border-slate-200 bg-white">
+            <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">📋 Selection Process</h3>
+            <p class="text-xs sm:text-sm text-slate-700">${escapeHtml(job.selectionProcess || "Shortlisting / Written Exam & Document Verification")}</p>
+          </div>
+
+          <!-- Post-wise Vacancy Table -->
           <div>
-            <h2 class="text-lg font-bold text-[#0F172A] mb-3 flex items-center gap-2">
-              <span class="w-1.5 h-5 rounded-full bg-[#2563EB]"></span>
-              Vacancy Details & Eligibility Breakdown
-            </h2>
-            <div class="overflow-x-auto rounded-2xl border border-[#E2E8F0]">
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-3">Post-Wise Vacancy &amp; Eligibility Breakdown</h2>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
               <table class="w-full text-left border-collapse text-xs sm:text-sm">
-                <thead class="bg-slate-100 text-[#0F172A] uppercase text-xs">
-                  <tr>
-                    <th class="py-3 px-4 font-bold">Post / Role Name</th>
-                    <th class="py-3 px-4 font-bold">Total Posts</th>
-                    <th class="py-3 px-4 font-bold">Essential Eligibility / Qualification</th>
+                <thead>
+                  <tr class="bg-slate-100 text-slate-800 border-b border-slate-200">
+                    <th class="py-3 px-4 font-bold">Post Name</th>
+                    <th class="py-3 px-4 font-bold">Vacancies</th>
+                    <th class="py-3 px-4 font-bold">Required Qualification</th>
                   </tr>
                 </thead>
-                <tbody class="bg-white">
-                  ${tableRowsHtml}
+                <tbody class="divide-y divide-slate-200">
+                  ${breakdownRows
+                    .map(
+                      (row) => `
+                    <tr class="hover:bg-slate-50">
+                      <td class="py-3 px-4 font-semibold text-slate-900">${escapeHtml(row.postName)}</td>
+                      <td class="py-3 px-4 font-bold text-blue-700">${escapeHtml(row.total)}</td>
+                      <td class="py-3 px-4 text-slate-600">${escapeHtml(row.qual)}</td>
+                    </tr>
+                  `,
+                    )
+                    .join("")}
                 </tbody>
               </table>
             </div>
           </div>
 
-          <!-- 4. Key Eligibility & Selection Process -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="rounded-2xl border border-[#E2E8F0] p-5 bg-slate-50/50">
-              <h3 class="text-base font-bold text-[#0F172A] mb-3">Key Eligibility Conditions</h3>
-              <ul class="space-y-2.5 text-sm text-slate-600">
-                ${eligibilityHtml}
-              </ul>
-            </div>
-            <div class="rounded-2xl border border-[#E2E8F0] p-5 bg-slate-50/50">
-              <h3 class="text-base font-bold text-[#0F172A] mb-3">Selection Process</h3>
-              <ul class="space-y-2.5 text-sm text-slate-600">
-                ${selectionHtml}
-              </ul>
-            </div>
-          </div>
-
-          <!-- 5. HIGHLIGHTED IMPORTANT DIRECT LINKS BOX -->
-          <div class="rounded-2xl bg-gradient-to-br from-[#0F172A] to-[#1E293B] p-6 sm:p-8 text-white shadow-lg border border-slate-700">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5 pb-4 border-b border-slate-700/80">
-              <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Verified Official Resources</span>
-                <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">Important Direct Links</h2>
-              </div>
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 self-start sm:self-auto">
-                ● Links Active & Verified
-              </span>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-              <!-- 1. Apply Online (Emerald Green) -->
-              <a href="${escapeHtml(job.applyUrl)}" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center text-center p-4 rounded-xl bg-[#059669] hover:bg-[#047857] text-white font-bold shadow-md transition-all active:scale-95">
-                <span class="inline-flex items-center gap-2 text-sm sm:text-base">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                  Apply Online
-                </span>
-                <span class="text-[11px] font-medium text-emerald-100 mt-1">Direct Application Link ↗</span>
+          <!-- Primary Official Action Links -->
+          <div class="pt-2">
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-3">Important Official Links</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <a
+                href="${escapeHtml(job.applyLink || "#")}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full py-3.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm text-center shadow-md shadow-blue-600/20 transition"
+              >
+                Apply Online Now ↗
               </a>
-
-              <!-- 2. Download Official Notification (Warm Amber) -->
-              <a href="${escapeHtml(job.notificationUrl)}" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center text-center p-4 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold shadow-md transition-all active:scale-95">
-                <span class="inline-flex items-center gap-2 text-sm sm:text-base">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
-                  Download Notification
-                </span>
-                <span class="text-[11px] font-medium text-amber-100 mt-1">Official PDF Notice ↗</span>
+              <a
+                href="${escapeHtml(job.notificationLink || job.applyLink || "#")}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full py-3.5 px-5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm text-center transition"
+              >
+                Download Notification PDF ↗
               </a>
-
-              <!-- 3. Official Website (Royal Blue) -->
-              <a href="${escapeHtml(job.websiteUrl)}" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center text-center p-4 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-bold shadow-md transition-all active:scale-95">
-                <span class="inline-flex items-center gap-2 text-sm sm:text-base">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" /></svg>
-                  Official Website
-                </span>
-                <span class="text-[11px] font-medium text-blue-100 mt-1">Visit Official Portal ↗</span>
+              <a
+                href="${escapeHtml(job.officialWebsite || job.applyLink || "#")}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 font-bold text-sm text-center transition"
+              >
+                Official Website ↗
               </a>
             </div>
           </div>
         </div>
       `;
 
-        document.getElementById("feedView").classList.add("hidden");
-        document.getElementById("detailView").classList.remove("hidden");
         window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // --- Navigation & Deep Link Routing (?job= / ?category=) ---
+      function syncUrlParams({ jobId = null, category = null } = {}) {
+        try {
+          const url = new URL(window.location.href);
+          if (jobId) {
+            url.searchParams.set("job", jobId);
+            url.searchParams.delete("category");
+          } else {
+            url.searchParams.delete("job");
+            if (category && category !== "All Jobs") {
+              url.searchParams.set("category", category);
+            } else {
+              url.searchParams.delete("category");
+            }
+          }
+          window.history.pushState({ jobId, category }, "", url);
+        } catch (e) {
+          // Fallback if sandboxed iframe blocks pushState
+        }
+      }
+
+      function updateCategoryPillsUI() {
+        document.querySelectorAll(".cat-pill").forEach((btn) => {
+          const isSelected = btn.getAttribute("data-cat") === activeCategory;
+          btn.className = isSelected
+            ? "cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-blue-600 text-white shadow-sm"
+            : "cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200";
+        });
+      }
+
+      window.selectCategory = function (category) {
+        activeCategory = category;
+        activeJobId = null;
+        document.getElementById("detail-view").classList.add("hidden");
+        document.getElementById("listing-view").classList.remove("hidden");
+        updateCategoryPillsUI();
+        updateJobSEO(null);
+        syncUrlParams({ category });
+        renderJobsGrid();
       };
 
-      window.showFeedView = function () {
-        document.getElementById("detailView").classList.add("hidden");
-        document.getElementById("feedView").classList.remove("hidden");
-        window.scrollTo({ top: 0, behavior: "smooth" });
+      window.navigateHome = function () {
+        searchQuery = "";
+        document.getElementById("search-input").value = "";
+        document.getElementById("clear-search-btn").classList.add("hidden");
+        window.selectCategory("All Jobs");
       };
 
-      // Share Link Helper
-      window.copyPostShareLink = function () {
-        if (!currentDetailJob) return;
-        const shareText = `${currentDetailJob.title} (${currentDetailJob.organization}) — Apply Direct on ApplyMarg: ${currentDetailJob.applyUrl}`;
-        const tempInput = document.createElement("textarea");
-        tempInput.value = shareText;
+      window.openJobDetail = function (jobId) {
+        syncUrlParams({ jobId });
+        renderJobDetail(jobId);
+      };
+
+      window.closeJobDetail = function (pushUrl = true) {
+        activeJobId = null;
+        document.getElementById("detail-view").classList.add("hidden");
+        document.getElementById("listing-view").classList.remove("hidden");
+        updateJobSEO(null);
+        if (pushUrl) {
+          syncUrlParams({ category: activeCategory });
+        }
+        renderJobsGrid();
+      };
+
+      window.clearSearch = function () {
+        searchQuery = "";
+        document.getElementById("search-input").value = "";
+        document.getElementById("clear-search-btn").classList.add("hidden");
+        renderJobsGrid();
+      };
+
+      window.resetAllFilters = function () {
+        window.navigateHome();
+      };
+
+      // --- Share Helpers (WhatsApp & Copy Deep Link) ---
+      function getShareableJobUrl() {
+        const base =
+          window.location.origin && window.location.origin !== "null"
+            ? `${window.location.origin}${window.location.pathname}`
+            : "https://applymarg.web.app/";
+        return activeJobId
+          ? `${base}?job=${encodeURIComponent(activeJobId)}`
+          : base;
+      }
+
+      window.copyCurrentJobLink = function () {
+        const shareUrl = getShareableJobUrl();
+        const tempInput = document.createElement("input");
+        tempInput.value = shareUrl;
         document.body.appendChild(tempInput);
         tempInput.select();
         document.execCommand("copy");
         document.body.removeChild(tempInput);
-        showToast("Post details & direct link copied to clipboard!");
+        showToast("Direct job link copied to clipboard!");
       };
 
-      // Admin Modal Controls
-      window.openAdminLoginModal = function () {
-        if (isAdmin) return;
-        document.getElementById("loginErrorMsg").classList.add("hidden");
-        document.getElementById("adminLoginModal").classList.remove("hidden");
-      };
-      window.closeAdminLoginModal = function () {
-        document.getElementById("adminLoginModal").classList.add("hidden");
-      };
-      window.openPostModal = function () {
-        document.getElementById("postModal").classList.remove("hidden");
-      };
-      window.closePostModal = function () {
-        document.getElementById("postModal").classList.add("hidden");
+      window.shareCurrentJobWhatsApp = function () {
+        const job = allJobs.find((j) => String(j.id) === String(activeJobId));
+        const shareUrl = getShareableJobUrl();
+        const text = job
+          ? `📢 *${job.title}*\n🏢 ${job.org}\n🎓 ${job.qualification}\n🗓 Last Date: ${job.lastDate}\n\nApply & Details:\n${shareUrl}`
+          : `Check out latest Govt & IT jobs on ApplyMarg: ${shareUrl}`;
+        window.open(
+          `https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`,
+          "_blank",
+          "noopener",
+        );
       };
 
-      // Secret Shortcut: Ctrl + Shift + A
-      document.addEventListener("keydown", (e) => {
-        if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "a") {
-          e.preventDefault();
-          window.openAdminLoginModal();
+      // --- Admin Authentication & Job Publishing ---
+      function updateAdminUIState() {
+        const panel = document.getElementById("admin-panel");
+        const mobileBadge = document.getElementById(
+          "admin-status-badge-mobile",
+        );
+        if (currentAdminUser) {
+          panel.classList.remove("hidden");
+          mobileBadge.classList.remove("hidden");
+          mobileBadge.classList.add("inline-flex");
+        } else {
+          panel.classList.add("hidden");
+          mobileBadge.classList.add("hidden");
+          mobileBadge.classList.remove("inline-flex");
         }
-      });
+        renderCurrentView();
+      }
 
-      // Firebase Admin Sign-In
+      window.openAdminModal = function () {
+        if (currentAdminUser) {
+          document
+            .getElementById("admin-panel")
+            .scrollIntoView({ behavior: "smooth" });
+          return;
+        }
+        document.getElementById("admin-error-msg").classList.add("hidden");
+        document.getElementById("admin-modal").classList.remove("hidden");
+      };
+
+      window.closeAdminModal = function () {
+        document.getElementById("admin-modal").classList.add("hidden");
+      };
+
+      window.toggleJobForm = function () {
+        const form = document.getElementById("post-job-form");
+        form.classList.toggle("hidden");
+      };
+
       window.handleAdminLogin = async function (e) {
         e.preventDefault();
-        const email = document.getElementById("adminEmail").value.trim();
-        const password = document.getElementById("adminPassword").value;
-        const errEl = document.getElementById("loginErrorMsg");
-        const btn = document.getElementById("loginSubmitBtn");
+        const email = document.getElementById("admin-email").value.trim();
+        const password = document.getElementById("admin-password").value;
+        const errBox = document.getElementById("admin-error-msg");
+        errBox.classList.add("hidden");
 
-        btn.disabled = true;
-        btn.textContent = "Signing in...";
-        errEl.classList.add("hidden");
+        if (!auth) {
+          errBox.textContent =
+            "Firebase Auth config not connected in this preview environment.";
+          errBox.classList.remove("hidden");
+          return;
+        }
 
         try {
           await signInWithEmailAndPassword(auth, email, password);
-          window.closeAdminLoginModal();
-          e.target.reset();
-          showToast("Welcome back, Admin!");
+          closeAdminModal();
+          showToast("Signed in as ApplyMarg Admin");
         } catch (err) {
-          errEl.textContent =
-            "Invalid email/password or domain not authorized in Firebase.";
-          errEl.classList.remove("hidden");
-        } finally {
-          btn.disabled = false;
-          btn.textContent = "Sign In as Admin";
+          errBox.textContent = err.message || "Invalid admin credentials.";
+          errBox.classList.remove("hidden");
         }
       };
 
       window.adminLogout = async function () {
-        await signOut(auth);
-        showToast("Logged out of Admin Portal");
+        if (auth) {
+          await signOut(auth);
+        }
+        currentAdminUser = null;
+        updateAdminUIState();
+        showToast("Logged out from Admin Portal");
       };
 
-      // Publish New Job to Firestore
-      window.handleCreateJob = async function (e) {
+      window.handlePublishJob = async function (e) {
         e.preventDefault();
-        if (!isAdmin) return;
-
-        const btn = document.getElementById("publishBtn");
-        btn.disabled = true;
-        btn.textContent = "Publishing...";
-
-        const form = e.target;
-        const formData = new FormData(form);
-        const todayStr = new Date().toLocaleDateString("en-IN", {
-          day: "2-digit",
-          month: "short",
-          year: "numeric",
-        });
-        const rawSteps = (formData.get("selectionSteps") || "").trim();
-        const selectionProcess = rawSteps
-          ? rawSteps
-              .split("\n")
-              .map((s) => s.trim())
-              .filter(Boolean)
-          : [
-              "Online Application & Screening",
-              "Written / Technical Evaluation & Interview",
-              "Final Document Verification",
-            ];
-
+        const fd = new FormData(e.target);
         const newJob = {
-          title: formData.get("title").trim(),
-          organization: formData.get("organization").trim(),
-          category: formData.get("category"),
-          status: "NEW",
-          publishedDate: todayStr,
-          startDate: formData.get("startDate").trim(),
-          lastDate: formData.get("lastDate").trim(),
-          examDate: (formData.get("examDate") || "To Be Announced").trim(),
-          location: formData.get("location").trim(),
-          vacancies: formData.get("vacancies").trim(),
-          qualification: formData.get("qualification").trim(),
-          salary: formData.get("salary").trim(),
-          ageLimit: formData.get("ageLimit").trim(),
-          feeGeneral: formData.get("feeGeneral").trim(),
-          feeReserved: formData.get("feeReserved").trim(),
-          overview: formData.get("overview").trim(),
-          vacancyTable: [
-            {
-              postName: formData.get("title").trim(),
-              total: formData.get("vacancies").trim(),
-              qual: formData.get("qualification").trim(),
-            },
-          ],
-          eligibilityPoints: [
-            `Essential Qualification: ${formData.get("qualification").trim()}`,
-            `Age Limit: ${formData.get("ageLimit").trim()}`,
-            "Candidates must submit their application online before the closing date.",
-          ],
-          selectionProcess,
-          applyUrl: formData.get("applyUrl").trim(),
-          notificationUrl: formData.get("notificationUrl").trim(),
-          websiteUrl: formData.get("websiteUrl").trim(),
-          createdAt: serverTimestamp(),
+          title: fd.get("title"),
+          org: fd.get("org"),
+          category: fd.get("category"),
+          location: fd.get("location"),
+          qualification: fd.get("qualification"),
+          totalVacancies: fd.get("totalVacancies"),
+          lastDate: fd.get("lastDate"),
+          feeDetails: fd.get("feeDetails"),
+          ageLimit: fd.get("ageLimit"),
+          selectionProcess: fd.get("selectionProcess"),
+          applyLink: fd.get("applyLink"),
+          notificationLink: fd.get("notificationLink") || fd.get("applyLink"),
+          officialWebsite: fd.get("officialWebsite") || fd.get("applyLink"),
+          description: fd.get("description"),
+          postedDate: new Date().toISOString().split("T")[0],
         };
 
-        try {
-          await addDoc(collection(db, "jobs"), newJob);
-          form.reset();
-          window.closePostModal();
-          window.selectCategory("All Jobs");
-          window.showFeedView();
-          await fetchJobs();
-          showToast("New job post published live to ApplyMarg!");
-        } catch (err) {
-          showToast("Publish failed: " + err.message);
-        } finally {
-          btn.disabled = false;
-          btn.textContent = "Publish Job Live";
+        if (db && currentAdminUser) {
+          try {
+            const appId =
+              typeof __app_id !== "undefined" ? __app_id : "applymarg";
+            await addDoc(
+              collection(db, "artifacts", appId, "public", "data", "jobs"),
+              {
+                ...newJob,
+                createdAt: serverTimestamp(),
+              },
+            );
+            e.target.reset();
+            toggleJobForm();
+            showToast("Job notification published live!");
+          } catch (err) {
+            showToast("Publish failed: " + err.message, true);
+          }
+        } else {
+          allJobs.unshift({ id: "job-" + Date.now(), ...newJob });
+          e.target.reset();
+          toggleJobForm();
+          renderJobsGrid();
+          showToast("Job added to session feed!");
         }
       };
 
-      // Delete Firestore Post
-      window.openDeleteModal = function (jobId) {
-        pendingDeleteId = jobId;
-        document
-          .getElementById("deleteConfirmModal")
-          .classList.remove("hidden");
-      };
-      window.closeDeleteModal = function () {
-        pendingDeleteId = null;
-        document.getElementById("deleteConfirmModal").classList.add("hidden");
-      };
-      window.confirmDeleteJob = async function () {
-        if (!isAdmin || !pendingDeleteId) return;
-        const btn = document.getElementById("confirmDeleteBtn");
-        btn.disabled = true;
-        btn.textContent = "Deleting...";
-        try {
-          await deleteDoc(doc(db, "jobs", pendingDeleteId));
-          window.closeDeleteModal();
-          await fetchJobs();
-          showToast("Job post deleted from database.");
-        } catch (err) {
-          showToast("Error deleting post: " + err.message);
-        } finally {
-          btn.disabled = false;
-          btn.textContent = "Yes, Delete";
+      window.deleteJob = async function (jobId, isLiveDoc) {
+        if (db && isLiveDoc && currentAdminUser) {
+          try {
+            const appId =
+              typeof __app_id !== "undefined" ? __app_id : "applymarg";
+            await deleteDoc(
+              doc(db, "artifacts", appId, "public", "data", "jobs", jobId),
+            );
+            showToast("Job deleted from Firestore");
+          } catch (err) {
+            showToast("Delete failed: " + err.message, true);
+          }
+        } else {
+          allJobs = allJobs.filter((j) => String(j.id) !== String(jobId));
+          renderJobsGrid();
+          showToast("Sample job removed from view");
         }
       };
 
-      // Toast Notification Utility
-      function showToast(msg) {
-        const toast = document.getElementById("toast");
-        document.getElementById("toastMessage").textContent = msg;
-        toast.classList.remove("hidden");
-        setTimeout(() => {
-          toast.classList.add("hidden");
-        }, 3200);
-      }
+      // --- Search Input & Keyboard Shortcuts ---
+      document.getElementById("search-input").addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        const clearBtn = document.getElementById("clear-search-btn");
+        if (searchQuery.trim()) {
+          clearBtn.classList.remove("hidden");
+        } else {
+          clearBtn.classList.add("hidden");
+        }
+        if (activeJobId) {
+          closeJobDetail(true);
+        } else {
+          renderJobsGrid();
+        }
+      });
 
-      // HTML Escaping Utility
+      document.addEventListener("keydown", (e) => {
+        if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "a") {
+          e.preventDefault();
+          openAdminModal();
+        }
+      });
+
+      window.addEventListener("popstate", () => {
+        applyInitialRouteFromURL();
+      });
+
       function escapeHtml(str) {
-        if (str === null || str === undefined) return "";
-        return String(str)
+        return String(str || "")
           .replace(/&/g, "&amp;")
           .replace(/</g, "&lt;")
           .replace(/>/g, "&gt;")
@@ -1915,8 +1565,35 @@
           .replace(/'/g, "&#039;");
       }
 
-      // Boot Application
-      fetchJobs();
+      function renderCurrentView() {
+        if (activeJobId) {
+          renderJobDetail(activeJobId);
+        } else {
+          renderJobsGrid();
+        }
+      }
+
+      function applyInitialRouteFromURL() {
+        const params = new URLSearchParams(window.location.search);
+        const jobParam = params.get("job");
+        const catParam = params.get("category");
+
+        if (jobParam) {
+          renderJobDetail(jobParam);
+        } else if (catParam) {
+          activeCategory = catParam;
+          updateCategoryPillsUI();
+          renderJobsGrid();
+        } else {
+          activeJobId = null;
+          activeCategory = "All Jobs";
+          updateCategoryPillsUI();
+          renderJobsGrid();
+        }
+      }
+
+      // Boot initial view
+      applyInitialRouteFromURL();
     </script>
   </body>
 </html>
