@@ -3,14 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="google-site-verification"
-      content="3InY-7XNZhfjsDm1q939Q7Zwcedv1vc7cubI2y42spE"
-    />
     <title>
       ApplyMarg — Latest Govt Jobs, Sarkari Result, IT &amp; Fresher Walk-in
       Drives 2026
     </title>
+
     <!-- Primary SEO Meta Tags -->
     <meta
       name="title"
@@ -22,10 +19,24 @@
     />
     <meta
       name="keywords"
-      content="ApplyMarg, Sarkari Result 2026, Govt Jobs India, IT Jobs for Freshers, Off Campus Drive 2026, Software Engineer Walk-in, Internship Notifications, BPSC, SSC CGL"
+      content="ApplyMarg, Sarkari Result 2026, Govt Jobs India, IT Jobs for Freshers, Off Campus Drive 2026, Software Engineer Walk-in, Internship Notifications, BPSC, SSC CGL, DSSSB"
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://applymarg.web.app/" />
+
+    <!-- Google Search & Browser Tab Logo (Favicon + PNG + Inline SVG Fallback) -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="https://applymarg.web.app/logo.png"
+    />
+    <link rel="apple-touch-icon" href="https://applymarg.web.app/logo.png" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%234338ca'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 14L17 48h7.5l3.2-7.5h8.6l3.2 7.5H47L32 14zm-1.8 20.2L32 29.6l1.8 4.6h-3.6z' fill='%23ffffff'/%3E%3Ccircle cx='48' cy='16' r='5' fill='%2310b981'/%3E%3C/svg%3E"
+    />
 
     <!-- Open Graph / WhatsApp / Telegram Link Preview -->
     <meta property="og:type" content="website" />
@@ -39,6 +50,18 @@
       property="og:description"
       content="Direct official apply links, eligibility details, exam dates, and notification PDFs for Govt, IT, Freshers & Internships."
     />
+    <meta property="og:image" content="https://applymarg.web.app/logo.png" />
+
+    <!-- Google Search Site Name Schema ("ApplyMarg" instead of "Google") -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "ApplyMarg",
+        "alternateName": ["Apply Marg", "ApplyMarg Job Portal"],
+        "url": "https://applymarg.web.app/"
+      }
+    </script>
 
     <!-- Dynamic Google Jobs Structured Data Container -->
     <script id="job-schema-ld" type="application/ld+json">
@@ -65,7 +88,6 @@
         color: #0f172a;
         -webkit-tap-highlight-color: transparent;
       }
-      /* Hide scrollbar for clean horizontal category pills */
       .no-scrollbar::-webkit-scrollbar {
         display: none;
       }
@@ -89,7 +111,7 @@
     </style>
   </head>
   <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-    <!-- Toast Notification Banner (Replaces browser alert/confirm) -->
+    <!-- Toast Notification Banner -->
     <div
       id="toast-banner"
       class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl bg-slate-900 text-white px-4 py-3 shadow-2xl border border-slate-700 text-sm font-medium flex items-center gap-2.5 transition-all"
@@ -113,9 +135,20 @@
               class="flex items-center gap-2.5 text-left group focus:outline-none"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center font-extrabold text-lg shadow-md shadow-blue-600/20 group-hover:scale-105 transition-transform"
+                class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white flex items-center justify-center shadow-md shadow-blue-600/20 group-hover:scale-105 transition-transform"
               >
-                AM
+                <svg
+                  class="w-6 h-6"
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M32 12L15 50H23.2L26.8 41.8H37.2L40.8 50H49L32 12ZM29.6 35L32 29.4L34.4 35H29.6Z"
+                    fill="white"
+                  />
+                  <circle cx="49" cy="15" r="5.5" fill="#10B981" />
+                </svg>
               </div>
               <div>
                 <div class="flex items-center gap-1.5">
@@ -164,7 +197,7 @@
             <input
               id="search-input"
               type="text"
-              placeholder="Search SSC, Infosys, BPSC, B.Tech, Delhi..."
+              placeholder="Search SSC, Infosys, BPSC, DSSSB, B.Tech..."
               class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-slate-100/90 border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none transition-all"
             />
             <button
@@ -249,7 +282,15 @@
               Publish &amp; Manage Recruitment Notifications
             </h2>
           </div>
-          <div class="flex items-center gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              onclick="downloadBrandLogoPNG()"
+              type="button"
+              class="px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs sm:text-sm font-semibold transition"
+              title="Generate 512x512 logo.png for public/ folder"
+            >
+              ⬇ Download Logo (logo.png)
+            </button>
             <button
               onclick="toggleJobForm()"
               id="toggle-form-btn"
@@ -332,7 +373,7 @@
               class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
             />
           </div>
-          <div class="grid grid-cols-2 gap-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1"
                 >Total Vacancies *</label
@@ -346,15 +387,41 @@
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1"
-                >Last Date to Apply *</label
+                >Salary / Stipend</label
               >
               <input
-                name="lastDate"
-                required
-                placeholder="e.g., 28 Dec 2026"
+                name="salary"
+                placeholder="e.g., ₹44,900 - ₹1,42,400 / ₹4.5 LPA"
                 class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
               />
             </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label
+                for="last-date-input"
+                class="block text-xs font-bold text-slate-700"
+                >Last Date to Apply *</label
+              >
+              <label
+                class="inline-flex items-center gap-1 text-[11px] font-semibold text-blue-700 cursor-pointer select-none"
+              >
+                <input
+                  type="checkbox"
+                  id="no-expiry-toggle"
+                  onchange="toggleNoExpiryDate(this)"
+                  class="rounded border-slate-300 text-blue-600 focus:ring-blue-500"
+                />
+                Ongoing (No Expiry)
+              </label>
+            </div>
+            <input
+              id="last-date-input"
+              name="lastDate"
+              type="date"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1"
@@ -378,6 +445,16 @@
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1"
+              >Selection Process</label
+            >
+            <input
+              name="selectionProcess"
+              placeholder="e.g., Tier-I CBT, Tier-II CBT & Document Verification"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1"
               >Direct Apply Online URL *</label
             >
             <input
@@ -390,33 +467,12 @@
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1"
-              >Notification PDF URL</label
+              >Notification PDF / Official Website URL</label
             >
             <input
               name="notificationLink"
               type="url"
               placeholder="https://..."
-              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
-            />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1"
-              >Official Website URL</label
-            >
-            <input
-              name="officialWebsite"
-              type="url"
-              placeholder="https://..."
-              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
-            />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1"
-              >Selection Process</label
-            >
-            <input
-              name="selectionProcess"
-              placeholder="e.g., Tier-I CBT, Tier-II CBT & Document Verification"
               class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
             />
           </div>
@@ -451,8 +507,10 @@
 
       <!-- LISTING VIEW -->
       <div id="listing-view">
-        <!-- Status Bar -->
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+        <!-- Status & Auto-Expiry Protection Banner -->
+        <div
+          class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 bg-white p-4 rounded-2xl border border-slate-200/80 shadow-2xs"
+        >
           <div>
             <h1
               id="feed-heading"
@@ -460,16 +518,25 @@
             >
               Latest Recruitment &amp; Job Notifications
             </h1>
-            <p id="feed-subheading" class="text-xs sm:text-sm text-slate-500">
-              Showing verified openings with direct official apply portals
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              Verified Govt, IT &amp; Fresher openings with direct official
+              apply portals
             </p>
           </div>
-          <span
-            id="job-count-pill"
-            class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-100 text-xs font-bold"
-          >
-            Loading...
-          </span>
+          <div class="flex flex-wrap items-center gap-2">
+            <span
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold"
+            >
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Expired posts auto-removed
+            </span>
+            <span
+              id="job-count-pill"
+              class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 border border-blue-100 text-xs font-bold"
+            >
+              Loading...
+            </span>
+          </div>
         </div>
 
         <!-- Responsive Job Cards Grid -->
@@ -487,11 +554,11 @@
         >
           <div class="text-4xl mb-3">🔍</div>
           <h3 class="text-base font-bold text-slate-900">
-            No matching notifications found
+            No matching active notifications found
           </h3>
           <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
             Try clearing your search keyword or switching to "All Jobs" to view
-            all active openings.
+            all currently open recruitments.
           </p>
           <button
             onclick="resetAllFilters()"
@@ -504,7 +571,6 @@
 
       <!-- DETAIL VIEW (Single Job Full Breakdown + Deep Link SEO) -->
       <article id="detail-view" class="hidden animate-fade-up">
-        <!-- Top Breadcrumb & Share Action Bar -->
         <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
           <button
             onclick="closeJobDetail()"
@@ -524,12 +590,11 @@
               onclick="copyCurrentJobLink()"
               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-800 text-xs sm:text-sm font-semibold transition"
             >
-              <span>🔗</span> Copy Link
+              <span>🔗</span> Copy Job Link
             </button>
           </div>
         </div>
 
-        <!-- Detail Card Container -->
         <div
           id="detail-content"
           class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden"
@@ -675,15 +740,15 @@
       </div>
     </div>
 
-    <!-- Application Logic & Firebase Integration -->
+    <!-- Complete Modular Application Script -->
     <script type="module">
-      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
       import {
         getAuth,
         signInWithEmailAndPassword,
         signOut,
         onAuthStateChanged,
-      } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+      } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
       import {
         getFirestore,
         collection,
@@ -692,89 +757,20 @@
         doc,
         onSnapshot,
         serverTimestamp,
-      } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+      } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-      // --- Curated Fallback / Initial Seed Notifications ---
+      // --- Curated Initial / Fallback Recruitment Notifications ---
       const SAMPLE_JOBS = [
-        {
-          id: "ssc-cgl-2026",
-          title: "SSC CGL 2026 Combined Graduate Level Examination",
-          org: "Staff Selection Commission (SSC)",
-          category: "Govt / Sarkari",
-          location: "All India",
-          qualification: "Bachelor's Degree in Any Stream",
-          totalVacancies: "14,582 Posts",
-          postedDate: "2026-12-01",
-          lastDate: "28 Dec 2026",
-          lastDateISO: "2026-12-28",
-          feeDetails:
-            "General / OBC / EWS: ₹100 | SC / ST / PwBD / Female: ₹0 (Exempted)",
-          ageLimit:
-            "18 – 32 Years (Post-wise age limits & category relaxation applicable)",
-          selectionProcess:
-            "Tier-I Computer Based Exam, Tier-II Exam & Document Verification",
-          applyLink: "https://ssc.gov.in/",
-          notificationLink: "https://ssc.gov.in/",
-          officialWebsite: "https://ssc.gov.in/",
-          description:
-            "Staff Selection Commission (SSC) has released the notification for Combined Graduate Level (CGL) Recruitment 2026 for Group 'B' and Group 'C' posts across Central Government Ministries and Departments.",
-          vacanciesBreakdown: [
-            {
-              postName: "Assistant Section Officer (ASO) in CSS / MEA",
-              total: "2,140",
-              qual: "Bachelor's Degree in Any Stream",
-            },
-            {
-              postName: "Inspector of Income Tax / GST & Central Excise (CBIC)",
-              total: "3,890",
-              qual: "Bachelor's Degree from Recognized University",
-            },
-            {
-              postName:
-                "Sub-Inspector in CBI / NIA & Junior Statistical Officer",
-              total: "1,420",
-              qual: "Bachelor's Degree (Statistics/Maths for JSO)",
-            },
-          ],
-        },
-        {
-          id: "infosys-se-offcampus-2026",
-          title: "Infosys System Engineer Off-Campus Drive 2026",
-          org: "Infosys Limited",
-          category: "IT & Corporate",
-          location: "Bengaluru, Pune, Hyderabad, Chennai",
-          qualification: "B.E / B.Tech / M.E / M.Tech / MCA / M.Sc (CS/IT)",
-          totalVacancies: "2,500+ Openings",
-          postedDate: "2026-12-03",
-          lastDate: "24 Dec 2026",
-          lastDateISO: "2026-12-24",
-          feeDetails: "No Application Fee (₹0)",
-          ageLimit: "2024, 2025 & 2026 Graduating Batches Eligible",
-          selectionProcess:
-            "Online Aptitude & Coding Assessment followed by Technical + HR Interview",
-          applyLink: "https://www.infosys.com/careers/",
-          notificationLink: "https://www.infosys.com/careers/",
-          officialWebsite: "https://www.infosys.com/",
-          description:
-            "Infosys is hiring engineering and computer science graduates for the System Engineer role across major Indian delivery centers. Package starts at ₹3.6 LPA with fast-track Specialist Programmer upgrade opportunities.",
-          vacanciesBreakdown: [
-            {
-              postName:
-                "System Engineer (Full Stack / Cloud / Enterprise Apps)",
-              total: "2,500+",
-              qual: "B.E / B.Tech / MCA / M.Sc (Min 60% throughout)",
-            },
-          ],
-        },
         {
           id: "bpsc-73rd-cce-2026",
           title: "BPSC 73rd Combined Competitive Examination (CCE)",
           org: "Bihar Public Service Commission (BPSC)",
           category: "Govt / Sarkari",
           location: "Bihar",
-          qualification: "Graduate Degree from Recognized University",
+          qualification: "Graduate Degree in Any Stream",
           totalVacancies: "1,950 Posts",
-          postedDate: "2026-12-04",
+          salary: "Level-9 & Level-7 (₹53,100 – ₹1,67,800)",
+          postedDate: "2026-12-05",
           lastDate: "30 Dec 2026",
           lastDateISO: "2026-12-30",
           feeDetails:
@@ -807,6 +803,107 @@
           ],
         },
         {
+          id: "dsssb-tgt-pgt-2026",
+          title: "DSSSB TGT, PGT & Assistant Teacher Recruitment 2026",
+          org: "Delhi Subordinate Services Selection Board (DSSSB)",
+          category: "Govt / Sarkari",
+          location: "New Delhi",
+          qualification: "Graduate / Post Graduate with B.Ed & CTET",
+          totalVacancies: "5,118 Posts",
+          salary: "Pay Level-7 (₹44,900 – ₹1,42,400)",
+          postedDate: "2026-12-06",
+          lastDate: "28 Dec 2026",
+          lastDateISO: "2026-12-28",
+          feeDetails: "General / OBC / EWS: ₹100 | SC / ST / PwBD / Female: ₹0",
+          ageLimit: "Up to 30 Years (TGT) / Up to 36 Years (PGT)",
+          selectionProcess:
+            "One-Tier Computer Based Examination (CBT) & e-Dossier Verification",
+          applyLink: "https://dsssbonline.nic.in/",
+          notificationLink: "https://dsssb.delhi.gov.in/",
+          officialWebsite: "https://dsssb.delhi.gov.in/",
+          description:
+            "DSSSB invites online applications from eligible candidates for Trained Graduate Teacher (TGT), Post Graduate Teacher (PGT), and Primary Teacher vacancies under Directorate of Education, Delhi.",
+          vacanciesBreakdown: [
+            {
+              postName:
+                "Trained Graduate Teacher (TGT — Maths, Science, English, CS)",
+              total: "3,420",
+              qual: "Bachelor's Degree + B.Ed + CTET Paper-II",
+            },
+            {
+              postName: "Post Graduate Teacher (PGT — All Subjects)",
+              total: "1,698",
+              qual: "Master's Degree in Subject + B.Ed",
+            },
+          ],
+        },
+        {
+          id: "infosys-se-offcampus-2026",
+          title: "Infosys System Engineer Off-Campus Drive 2026",
+          org: "Infosys Limited",
+          category: "IT & Corporate",
+          location: "Bengaluru, Pune, Hyderabad, Chennai",
+          qualification: "B.E / B.Tech / M.E / M.Tech / MCA / M.Sc (CS/IT)",
+          totalVacancies: "2,500+ Openings",
+          salary: "₹3.60 LPA – ₹9.50 LPA (Role Dependent)",
+          postedDate: "2026-12-06",
+          lastDate: "24 Dec 2026",
+          lastDateISO: "2026-12-24",
+          feeDetails: "No Application Fee (₹0)",
+          ageLimit: "2024, 2025 & 2026 Graduating Batches Eligible",
+          selectionProcess:
+            "Online Aptitude & Coding Assessment followed by Technical + HR Interview",
+          applyLink: "https://www.infosys.com/careers/",
+          notificationLink: "https://www.infosys.com/careers/",
+          officialWebsite: "https://www.infosys.com/",
+          description:
+            "Infosys is hiring engineering and computer science graduates for the System Engineer role across major Indian delivery centers with fast-track Specialist Programmer upgrade opportunities.",
+          vacanciesBreakdown: [
+            {
+              postName:
+                "System Engineer (Full Stack / Cloud / Enterprise Apps)",
+              total: "2,500+",
+              qual: "B.E / B.Tech / MCA / M.Sc (Min 60% throughout)",
+            },
+          ],
+        },
+        {
+          id: "ssc-cgl-2026",
+          title: "SSC CGL 2026 Combined Graduate Level Examination",
+          org: "Staff Selection Commission (SSC)",
+          category: "Govt / Sarkari",
+          location: "All India",
+          qualification: "Bachelor's Degree in Any Stream",
+          totalVacancies: "14,582 Posts",
+          salary: "Pay Level-4 to Level-8 (₹25,500 – ₹1,51,100)",
+          postedDate: "2026-12-04",
+          lastDate: "29 Dec 2026",
+          lastDateISO: "2026-12-29",
+          feeDetails:
+            "General / OBC / EWS: ₹100 | SC / ST / PwBD / Female: ₹0 (Exempted)",
+          ageLimit:
+            "18 – 32 Years (Post-wise age limits & category relaxation applicable)",
+          selectionProcess:
+            "Tier-I Computer Based Exam, Tier-II Exam & Document Verification",
+          applyLink: "https://ssc.gov.in/",
+          notificationLink: "https://ssc.gov.in/",
+          officialWebsite: "https://ssc.gov.in/",
+          description:
+            "Staff Selection Commission (SSC) has released the notification for Combined Graduate Level (CGL) Recruitment 2026 for Group 'B' and Group 'C' posts across Central Government Ministries.",
+          vacanciesBreakdown: [
+            {
+              postName: "Assistant Section Officer (ASO) in CSS / MEA",
+              total: "2,140",
+              qual: "Bachelor's Degree in Any Stream",
+            },
+            {
+              postName: "Inspector of Income Tax / GST & Central Excise (CBIC)",
+              total: "3,890",
+              qual: "Bachelor's Degree from Recognized University",
+            },
+          ],
+        },
+        {
           id: "tcs-nqt-fresher-2026",
           title: "TCS National Qualifier Test (NQT) — Ninja & Digital Hiring",
           org: "Tata Consultancy Services (TCS)",
@@ -814,7 +911,8 @@
           location: "Pan India (Mumbai, Delhi NCR, Kolkata, Bengaluru)",
           qualification: "B.Tech / B.E / BCA / B.Sc / MCA (2025 & 2026 Batch)",
           totalVacancies: "4,000+ Roles",
-          postedDate: "2026-12-05",
+          salary: "₹3.36 LPA (Ninja) | ₹7.0 LPA (Digital) | ₹9.0 LPA (Prime)",
+          postedDate: "2026-12-07",
           lastDate: "27 Dec 2026",
           lastDateISO: "2026-12-27",
           feeDetails: "Free Registration on TCS NextStep Portal",
@@ -825,40 +923,12 @@
           notificationLink: "https://www.tcs.com/careers/india",
           officialWebsite: "https://www.tcs.com/",
           description:
-            "TCS invites applications from fresh graduates for Ninja (₹3.36 LPA), Digital (₹7.0 LPA), and Prime (₹9.0 LPA) software engineering tracks.",
+            "TCS invites applications from fresh graduates for Ninja, Digital, and Prime software engineering tracks across major Indian IT hubs.",
           vacanciesBreakdown: [
             {
               postName: "Assistant System Engineer (Ninja / Digital / Prime)",
               total: "4,000+",
               qual: "B.E / B.Tech / MCA / M.Sc / BCA / B.Sc",
-            },
-          ],
-        },
-        {
-          id: "razorpay-sde-intern-2026",
-          title: "Software Engineering & QA Automation Internship (6 Months)",
-          org: "Razorpay Software Pvt Ltd",
-          category: "Internships",
-          location: "Bengaluru (Hybrid)",
-          qualification: "Pre-final / Final Year B.Tech / B.E / MCA Students",
-          totalVacancies: "45 Interns",
-          postedDate: "2026-12-06",
-          lastDate: "22 Dec 2026",
-          lastDateISO: "2026-12-22",
-          feeDetails: "No Fee | Stipend: ₹45,000 – ₹55,000 / Month",
-          ageLimit: "Graduating in 2026 or 2027",
-          selectionProcess:
-            "Resume Shortlist, DSA & Problem Solving Round, Hiring Manager Discussion",
-          applyLink: "https://razorpay.com/jobs/",
-          notificationLink: "https://razorpay.com/jobs/",
-          officialWebsite: "https://razorpay.com/",
-          description:
-            "Work directly with Razorpay's Payments & Checkout engineering pods. High-performing interns receive Pre-Placement Offers (PPO) for full-time SDE-1 roles.",
-          vacanciesBreakdown: [
-            {
-              postName: "SDE Intern (Backend / Frontend / QA Automation)",
-              total: "45",
-              qual: "Pursuing B.Tech / B.E / MCA with strong DSA & JS/Go/Java",
             },
           ],
         },
@@ -870,9 +940,10 @@
           location: "Noida Sector-126 & Chennai",
           qualification: "Any Graduate / B.Tech / BCA / B.Sc (0–2 Years Exp)",
           totalVacancies: "320 Posts",
-          postedDate: "2026-12-07",
-          lastDate: "19 Dec 2026 (Walk-in Date)",
-          lastDateISO: "2026-12-19",
+          salary: "₹3.25 LPA – ₹4.80 LPA + Shift Allowances",
+          postedDate: "2026-12-08",
+          lastDate: "11 Dec 2026",
+          lastDateISO: "2026-12-11",
           feeDetails: "Free Walk-in Interview (Carry 2 Resumes & Govt ID)",
           ageLimit: "19 – 30 Years",
           selectionProcess:
@@ -887,13 +958,13 @@
               postName:
                 "Analyst / Senior Analyst — IT Infrastructure & Cloud Support",
               total: "320",
-              qual: "Any Graduate with strong English communication & basic networking",
+              qual: "Any Graduate with strong communication & basic networking",
             },
           ],
         },
       ];
 
-      // --- State Management ---
+      // --- Application State ---
       let allJobs = [...SAMPLE_JOBS];
       let activeCategory = "All Jobs";
       let searchQuery = "";
@@ -902,12 +973,23 @@
       let db = null;
       let auth = null;
 
-      // --- Optional Firebase Initialization (Connects automatically if config is provided) ---
+      // --- Firebase Configuration & Live Connection ---
+      // Replace placeholder values below with your Firebase Web App config if deploying outside auto-injected environment
+      const DEFAULT_FIREBASE_CONFIG = {
+        apiKey: "AIzaSyBjpXXOkzUFwl5ByPmiGApfKSuJjlRV_JY",
+        authDomain: "applymarg.firebaseapp.com",
+        projectId: "applymarg",
+        storageBucket: "applymarg.firebasestorage.app",
+        messagingSenderId: "645645045690",
+        appId: "1:645645045690:web:6cc4745c10f17edb37d783",
+        measurementId: "G-28K41RDD5H",
+      };
+
       try {
         const firebaseConfig =
           typeof __firebase_config !== "undefined"
             ? JSON.parse(__firebase_config)
-            : null;
+            : DEFAULT_FIREBASE_CONFIG;
 
         if (firebaseConfig && firebaseConfig.apiKey) {
           const app = initializeApp(firebaseConfig);
@@ -916,9 +998,13 @@
           const appId =
             typeof __app_id !== "undefined" ? __app_id : "applymarg";
 
-          onAuthStateChanged(auth, (user) => {
+          onAuthStateChanged(auth, async (user) => {
             currentAdminUser = user && !user.isAnonymous ? user : null;
             updateAdminUIState();
+            if (currentAdminUser) {
+              allJobs = await processJobsWithAutoExpiry(allJobs);
+              renderCurrentView();
+            }
           });
 
           const jobsCol = collection(
@@ -931,7 +1017,7 @@
           );
           onSnapshot(
             jobsCol,
-            (snapshot) => {
+            async (snapshot) => {
               const liveJobs = [];
               snapshot.forEach((docSnap) => {
                 liveJobs.push({
@@ -940,7 +1026,10 @@
                   isLiveDoc: true,
                 });
               });
-              allJobs = [...liveJobs, ...SAMPLE_JOBS];
+              allJobs = await processJobsWithAutoExpiry([
+                ...liveJobs,
+                ...SAMPLE_JOBS,
+              ]);
               renderCurrentView();
             },
             (err) => {
@@ -952,7 +1041,95 @@
         console.warn("Running in standalone mode:", err.message);
       }
 
-      // --- Toast Helper ---
+      // --- Automatic Job Expiry & Urgency Helpers ---
+      function parseDeadlineDate(lastDateStr) {
+        if (!lastDateStr) return null;
+        const cleanStr = String(lastDateStr)
+          .replace(/\(.*?\)/g, "")
+          .trim();
+        if (/^(asap|open|ongoing|tba|no expiry)$/i.test(cleanStr)) {
+          return null;
+        }
+
+        if (/^\d{4}-\d{2}-\d{2}$/.test(cleanStr)) {
+          const [y, m, d] = cleanStr.split("-").map(Number);
+          return new Date(y, m - 1, d, 23, 59, 59, 999);
+        }
+
+        const parsed = new Date(cleanStr);
+        if (!isNaN(parsed.getTime())) {
+          parsed.setHours(23, 59, 59, 999);
+          return parsed;
+        }
+        return null;
+      }
+
+      function isJobExpired(lastDateStr) {
+        const deadline = parseDeadlineDate(lastDateStr);
+        if (!deadline) return false;
+        return new Date() > deadline;
+      }
+
+      function getExpiryBadgeInfo(lastDateStr) {
+        if (!lastDateStr) return { label: "Open", urgent: false };
+        const cleanStr = String(lastDateStr)
+          .replace(/\(.*?\)/g, "")
+          .trim();
+        if (/^(asap|open|ongoing|tba|no expiry)$/i.test(cleanStr)) {
+          return { label: "Ongoing", urgent: false };
+        }
+
+        const target = parseDeadlineDate(cleanStr);
+        if (!target) {
+          return { label: `Last Date: ${lastDateStr}`, urgent: false };
+        }
+
+        const now = new Date();
+        const diffMs = target - now;
+        const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+        const formattedDate = target.toLocaleDateString("en-IN", {
+          day: "2-digit",
+          month: "short",
+          year: "numeric",
+        });
+
+        if (diffDays <= 0)
+          return { label: `🔥 Closes Today (${formattedDate})`, urgent: true };
+        if (diffDays <= 3)
+          return { label: `⏳ Closing Soon (${formattedDate})`, urgent: true };
+        return { label: `Last Date: ${formattedDate}`, urgent: false };
+      }
+
+      async function processJobsWithAutoExpiry(rawJobs) {
+        const validJobs = [];
+        let deletedCount = 0;
+        const appId = typeof __app_id !== "undefined" ? __app_id : "applymarg";
+
+        for (const job of rawJobs) {
+          if (isJobExpired(job.lastDateISO || job.lastDate)) {
+            // Permanently delete expired Firestore document when Admin is logged in
+            if (db && currentAdminUser && job.isLiveDoc && job.id) {
+              try {
+                await deleteDoc(
+                  doc(db, "artifacts", appId, "public", "data", "jobs", job.id),
+                );
+                deletedCount++;
+              } catch (err) {
+                console.warn("Expired cleanup skipped:", err.message);
+              }
+            }
+            continue; // Always hide expired jobs from public visitors
+          }
+          validJobs.push(job);
+        }
+
+        if (deletedCount > 0) {
+          showToast(`Cleaned up ${deletedCount} expired job(s) from database`);
+        }
+        return validJobs;
+      }
+
+      // --- Toast Notification Helper ---
       function showToast(msg, isError = false) {
         const banner = document.getElementById("toast-banner");
         const icon = document.getElementById("toast-icon");
@@ -966,7 +1143,7 @@
         clearTimeout(window._toastTimer);
         window._toastTimer = setTimeout(
           () => banner.classList.add("hidden"),
-          3200,
+          3400,
         );
       }
 
@@ -987,7 +1164,7 @@
           "@type": "JobPosting",
           title: job.title || "",
           description: `${job.title} recruitment at ${job.org}. Qualification: ${job.qualification}. Location: ${job.location}.`,
-          datePosted: job.postedDate || "2026-12-07",
+          datePosted: job.postedDate || "2026-12-08",
           validThrough: job.lastDateISO || "2026-12-31",
           employmentType:
             job.category === "Internships" ? "INTERN" : "FULL_TIME",
@@ -1010,7 +1187,6 @@
         }
       }
 
-      // --- Category Styling Badge Helper ---
       function getCategoryBadgeClasses(category) {
         switch (category) {
           case "Govt / Sarkari":
@@ -1069,16 +1245,19 @@
 
         emptyState.classList.add("hidden");
         grid.innerHTML = filtered
-          .map(
-            (job) => `
+          .map((job) => {
+            const expiryBadge = getExpiryBadgeInfo(
+              job.lastDateISO || job.lastDate,
+            );
+            return `
         <article class="group bg-white rounded-2xl border border-slate-200/90 hover:border-blue-400 p-5 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
               <span class="inline-flex items-center px-2.5 py-1 rounded-lg border text-xs font-bold ${getCategoryBadgeClasses(job.category)}">
                 ${escapeHtml(job.category)}
               </span>
-              <span class="text-xs font-semibold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-lg">
-                Last Date: ${escapeHtml(job.lastDate)}
+              <span class="text-xs font-semibold ${expiryBadge.urgent ? "text-amber-800 bg-amber-100 border border-amber-300" : "text-rose-600 bg-rose-50"} px-2.5 py-1 rounded-lg">
+                ${escapeHtml(expiryBadge.label)}
               </span>
             </div>
 
@@ -1100,6 +1279,15 @@
                 <span class="font-bold text-slate-800 shrink-0">👥 Posts:</span>
                 <span>${escapeHtml(job.totalVacancies)}</span>
               </div>
+              ${
+                job.salary
+                  ? `
+              <div class="flex items-start gap-2">
+                <span class="font-bold text-slate-800 shrink-0">💰 Pay:</span>
+                <span>${escapeHtml(job.salary)}</span>
+              </div>`
+                  : ""
+              }
               <div class="flex items-start gap-2">
                 <span class="font-bold text-slate-800 shrink-0">📍 Location:</span>
                 <span>${escapeHtml(job.location)}</span>
@@ -1112,7 +1300,7 @@
               onclick="openJobDetail('${escapeHtml(job.id)}')"
               class="flex-1 py-2.5 px-4 rounded-xl bg-slate-900 group-hover:bg-blue-600 text-white text-xs sm:text-sm font-bold transition-colors text-center"
             >
-              Full Details &amp; Links →
+              View Details &amp; Apply →
             </button>
             ${
               currentAdminUser
@@ -1127,8 +1315,8 @@
             }
           </div>
         </article>
-      `,
-          )
+      `;
+          })
           .join("");
       }
 
@@ -1136,7 +1324,22 @@
       function renderJobDetail(jobId) {
         const job = allJobs.find((j) => String(j.id) === String(jobId));
         if (!job) {
-          closeJobDetail(false);
+          activeJobId = null;
+          document.getElementById("listing-view").classList.add("hidden");
+          document.getElementById("detail-view").classList.remove("hidden");
+          updateJobSEO(null);
+          document.getElementById("detail-content").innerHTML = `
+          <div class="p-8 sm:p-12 text-center">
+            <div class="text-4xl mb-3">⏰</div>
+            <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900">This Job Application Deadline Has Passed</h1>
+            <p class="text-sm text-slate-600 mt-2 max-w-md mx-auto">
+              To keep ApplyMarg accurate and up to date, expired recruitment notices are automatically closed after their last date.
+            </p>
+            <button onclick="navigateHome()" class="mt-6 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm transition">
+              Browse Active Openings →
+            </button>
+          </div>
+        `;
           return;
         }
 
@@ -1175,7 +1378,6 @@
         </div>
 
         <div class="p-5 sm:p-8 space-y-6">
-          <!-- Key Highlights Grid -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
               <div class="text-xs font-bold text-slate-500 uppercase">Total Vacancies</div>
@@ -1186,8 +1388,8 @@
               <div class="text-base font-extrabold text-rose-900 mt-1">${escapeHtml(job.lastDate)}</div>
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
-              <div class="text-xs font-bold text-slate-500 uppercase">Eligibility</div>
-              <div class="text-sm font-bold text-slate-900 mt-1">${escapeHtml(job.qualification)}</div>
+              <div class="text-xs font-bold text-slate-500 uppercase">Salary / Pay Scale</div>
+              <div class="text-sm font-bold text-slate-900 mt-1">${escapeHtml(job.salary || "As per norms")}</div>
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
               <div class="text-xs font-bold text-slate-500 uppercase">Job Location</div>
@@ -1195,7 +1397,6 @@
             </div>
           </div>
 
-          <!-- Overview -->
           <div>
             <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-2">Recruitment Overview</h2>
             <p class="text-sm text-slate-700 leading-relaxed bg-slate-50/70 p-4 rounded-xl border border-slate-100">
@@ -1203,7 +1404,6 @@
             </p>
           </div>
 
-          <!-- Fee, Age Limit & Selection Process -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="p-4 rounded-xl border border-slate-200 bg-white">
               <h3 class="text-sm font-extrabold text-slate-900 mb-1.5">💳 Application Fee</h3>
@@ -1220,9 +1420,8 @@
             <p class="text-xs sm:text-sm text-slate-700">${escapeHtml(job.selectionProcess || "Shortlisting / Written Exam & Document Verification")}</p>
           </div>
 
-          <!-- Post-wise Vacancy Table -->
           <div>
-            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-3">Post-Wise Vacancy &amp; Eligibility Breakdown</h2>
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-3">Important Dates &amp; Vacancy Breakdown</h2>
             <div class="overflow-x-auto rounded-xl border border-slate-200">
               <table class="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead>
@@ -1249,7 +1448,6 @@
             </div>
           </div>
 
-          <!-- Primary Official Action Links -->
           <div class="pt-2">
             <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mb-3">Important Official Links</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -1259,7 +1457,7 @@
                 rel="noopener noreferrer"
                 class="w-full py-3.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm text-center shadow-md shadow-blue-600/20 transition"
               >
-                Apply Online Now ↗
+                Apply Now (Official Link) ↗
               </a>
               <a
                 href="${escapeHtml(job.notificationLink || job.applyLink || "#")}"
@@ -1302,7 +1500,7 @@
           }
           window.history.pushState({ jobId, category }, "", url);
         } catch (e) {
-          // Fallback if sandboxed iframe blocks pushState
+          // Safe ignore in restricted iframe contexts
         }
       }
 
@@ -1360,7 +1558,7 @@
         window.navigateHome();
       };
 
-      // --- Share Helpers (WhatsApp & Copy Deep Link) ---
+      // --- Share Helpers ---
       function getShareableJobUrl() {
         const base =
           window.location.origin && window.location.origin !== "null"
@@ -1395,7 +1593,7 @@
         );
       };
 
-      // --- Admin Authentication & Job Publishing ---
+      // --- Admin Authentication, Logo PNG Generator & Job Publishing ---
       function updateAdminUIState() {
         const panel = document.getElementById("admin-panel");
         const mobileBadge = document.getElementById(
@@ -1412,6 +1610,52 @@
         }
         renderCurrentView();
       }
+
+      window.toggleNoExpiryDate = function (checkbox) {
+        const dateInput = document.getElementById("last-date-input");
+        if (checkbox.checked) {
+          dateInput.value = "";
+          dateInput.disabled = true;
+          dateInput.required = false;
+        } else {
+          dateInput.disabled = false;
+          dateInput.required = true;
+        }
+      };
+
+      window.downloadBrandLogoPNG = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = 512;
+        canvas.height = 512;
+        const ctx = canvas.getContext("2d");
+
+        const grad = ctx.createLinearGradient(0, 0, 512, 512);
+        grad.addColorStop(0, "#2563eb");
+        grad.addColorStop(1, "#4338ca");
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.roundRect(0, 0, 512, 512, 112);
+        ctx.fill();
+
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "800 220px Inter, Arial, sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText("AM", 256, 272);
+
+        ctx.fillStyle = "#10b981";
+        ctx.beginPath();
+        ctx.arc(416, 108, 34, 0, Math.PI * 2);
+        ctx.fill();
+
+        const link = document.createElement("a");
+        link.download = "logo.png";
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+        showToast(
+          "Downloaded logo.png — place it inside G:\\ApplyMarg\\public\\",
+        );
+      };
 
       window.openAdminModal = function () {
         if (currentAdminUser) {
@@ -1442,7 +1686,7 @@
 
         if (!auth) {
           errBox.textContent =
-            "Firebase Auth config not connected in this preview environment.";
+            "Add your Firebase apiKey in index.html to connect live Admin Auth.";
           errBox.classList.remove("hidden");
           return;
         }
@@ -1469,6 +1713,21 @@
       window.handlePublishJob = async function (e) {
         e.preventDefault();
         const fd = new FormData(e.target);
+        const isNoExpiry = document.getElementById("no-expiry-toggle")?.checked;
+        const rawDate = fd.get("lastDate");
+        let displayLastDate = "Ongoing";
+        let isoDate = "";
+
+        if (!isNoExpiry && rawDate) {
+          isoDate = rawDate;
+          const [y, m, d] = rawDate.split("-").map(Number);
+          displayLastDate = new Date(y, m - 1, d).toLocaleDateString("en-IN", {
+            day: "2-digit",
+            month: "short",
+            year: "numeric",
+          });
+        }
+
         const newJob = {
           title: fd.get("title"),
           org: fd.get("org"),
@@ -1476,13 +1735,15 @@
           location: fd.get("location"),
           qualification: fd.get("qualification"),
           totalVacancies: fd.get("totalVacancies"),
-          lastDate: fd.get("lastDate"),
+          salary: fd.get("salary"),
+          lastDate: displayLastDate,
+          lastDateISO: isoDate,
           feeDetails: fd.get("feeDetails"),
           ageLimit: fd.get("ageLimit"),
           selectionProcess: fd.get("selectionProcess"),
           applyLink: fd.get("applyLink"),
           notificationLink: fd.get("notificationLink") || fd.get("applyLink"),
-          officialWebsite: fd.get("officialWebsite") || fd.get("applyLink"),
+          officialWebsite: fd.get("notificationLink") || fd.get("applyLink"),
           description: fd.get("description"),
           postedDate: new Date().toISOString().split("T")[0],
         };
@@ -1499,6 +1760,7 @@
               },
             );
             e.target.reset();
+            toggleNoExpiryDate({ checked: false });
             toggleJobForm();
             showToast("Job notification published live!");
           } catch (err) {
@@ -1507,6 +1769,7 @@
         } else {
           allJobs.unshift({ id: "job-" + Date.now(), ...newJob });
           e.target.reset();
+          toggleNoExpiryDate({ checked: false });
           toggleJobForm();
           renderJobsGrid();
           showToast("Job added to session feed!");
@@ -1528,7 +1791,7 @@
         } else {
           allJobs = allJobs.filter((j) => String(j.id) !== String(jobId));
           renderJobsGrid();
-          showToast("Sample job removed from view");
+          showToast("Job removed from view");
         }
       };
 
@@ -1595,8 +1858,11 @@
         }
       }
 
-      // Boot initial view
-      applyInitialRouteFromURL();
+      // Boot initial view with automatic expiry check
+      processJobsWithAutoExpiry(allJobs).then((filtered) => {
+        allJobs = filtered;
+        applyInitialRouteFromURL();
+      });
     </script>
   </body>
 </html>
