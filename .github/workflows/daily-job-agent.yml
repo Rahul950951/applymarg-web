@@ -1,0 +1,38 @@
+name: Daily ApplyMarg AI Job Agent
+
+on:
+  schedule:
+    # Runs every day at 02:30 UTC (8:00 AM IST)
+    - cron: "30 2 * * *"
+  workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  publish-daily-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install agent dependencies
+        run: npm install firebase-admin @google/genai
+
+      - name: Run AI Job Research & Publisher Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node agent/auto-job-agent.mjs
+
+      - name: Commit updated sitemap.xml if changed
+        run: |
+          git config user.name "ApplyMarg Bot"
+          git config user.email "bot@applymarg.web.app"
+          git add public/sitemap.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update sitemap with new daily jobs" && git push)
