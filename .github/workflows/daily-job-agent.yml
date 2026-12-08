@@ -22,7 +22,7 @@ jobs:
           node-version: "20"
 
       - name: Install agent dependencies
-        run: npm install firebase-admin @google/genai
+        run: npm install --no-audit --no-fund firebase-admin @google/genai @google-cloud/firestore
 
       - name: Run AI Job Research & Publisher Agent
         env:
