@@ -231,6 +231,13 @@
             🏛️ Govt / Sarkari
           </button>
           <button
+            data-cat="PSUs"
+            onclick="selectCategory('PSUs')"
+            class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
+          >
+            🏭 PSUs
+          </button>
+          <button
             data-cat="IT & Corporate"
             onclick="selectCategory('IT & Corporate')"
             class="cat-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200"
@@ -344,7 +351,7 @@
               required
               class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:border-blue-600 outline-none"
             >
-              <option value="Govt / Sarkari">Govt / Sarkari</option>
+              <option value="Govt / Sarkari">Govt / Sarkari</option><option value="PSUs">PSUs</option>
               <option value="IT & Corporate">IT &amp; Corporate</option>
               <option value="Freshers">Freshers</option>
               <option value="Internships">Internships</option>
@@ -966,7 +973,7 @@
 
       // --- Application State ---
       let allJobs = [...SAMPLE_JOBS];
-      let activeCategory = "All Jobs";
+      let activeCategory = "All Jobs"; let visibleJobsLimit = 12;
       let searchQuery = "";
       let activeJobId = null;
       let currentAdminUser = null;
@@ -1191,6 +1198,8 @@
         switch (category) {
           case "Govt / Sarkari":
             return "bg-indigo-50 text-indigo-700 border-indigo-200";
+          case "PSUs":
+            return "bg-purple-50 text-purple-700 border-purple-200";
           case "IT & Corporate":
             return "bg-sky-50 text-sky-700 border-sky-200";
           case "Freshers":
@@ -1244,7 +1253,21 @@
         }
 
         emptyState.classList.add("hidden");
-        grid.innerHTML = filtered
+        const visibleJobs = filtered.slice(0, visibleJobsLimit);
+        let seeMoreWrap = document.getElementById("see-more-container");
+        if (!seeMoreWrap) {
+          seeMoreWrap = document.createElement("div");
+          seeMoreWrap.id = "see-more-container";
+          seeMoreWrap.className = "mt-8 text-center";
+          grid.parentNode.insertBefore(seeMoreWrap, grid.nextSibling);
+        }
+        if (filtered.length > visibleJobsLimit) {
+          const remaining = filtered.length - visibleJobsLimit;
+          seeMoreWrap.innerHTML = `<button onclick="loadMoreJobs()" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm transition-all">See More Jobs (${remaining} more) ↓</button>`;
+        } else {
+          seeMoreWrap.innerHTML = "";
+        }
+        grid.innerHTML = visibleJobs
           .map((job) => {
             const expiryBadge = getExpiryBadgeInfo(
               job.lastDateISO || job.lastDate,
@@ -1513,9 +1536,15 @@
         });
       }
 
+      window.loadMoreJobs = function () {
+        visibleJobsLimit += 12;
+        renderJobsGrid();
+      };
+
       window.selectCategory = function (category) {
         activeCategory = category;
         activeJobId = null;
+        visibleJobsLimit = 12;
         document.getElementById("detail-view").classList.add("hidden");
         document.getElementById("listing-view").classList.remove("hidden");
         updateCategoryPillsUI();
@@ -1866,3 +1895,5 @@
     </script>
   </body>
 </html>
+
+
