@@ -18,27 +18,21 @@ const VALID_CATEGORIES = [
   "Walk-in"
 ];
 
-const MODELS_TO_TRY = [
-  "gemini-3-flash-preview",
-  "gemini-3.5-flash-lite",
-  "gemini-2.5-flash-lite"
-];
-
 const TODAY = new Date().toISOString().split("T")[0];
 
 async function fetchAllCurrentJobsSingleCall() {
   const prompt = `
-Today's date is ${TODAY}. Search Google thoroughly and list ALL currently active, real, verified recruitment openings across India in a single comprehensive JSON array covering all 6 categories:
+Today's date is ${TODAY}. List currently active, real, verified recruitment openings across India in a single comprehensive JSON array covering all 6 categories:
 1. "Govt / Sarkari" (Central & State Government Sarkari Naukri, SSC, UPSC, Railway, Banking, Teaching, Defence)
 2. "PSUs" (ONGC, NTPC, BHEL, IOCL, GAIL, SAIL, BEL, HAL, PGCIL, Coal India, DRDO, ISRO etc.)
 3. "IT & Corporate" (Infosys, TCS, Wipro, Accenture, Cognizant, Capgemini, HCL, Amazon, Microsoft, Google, product & service MNCs)
 4. "Freshers" (Off-campus drives & entry-level openings strictly for 2024, 2025, 2026 batch freshers in India)
 5. "Internships" (Paid internships & summer/winter industrial training openings for students & graduates in India)
-6. "Walk-in" (Walk-in interviews & direct recruitment drives happening this week across Indian cities)
+6. "Walk-in" (Walk-in interviews & direct recruitment drives happening across Indian cities)
 
 Rules:
-1. Aim for 4 to 6 distinct currently active openings per category (total ~24 to 36 real jobs).
-2. Every job MUST be currently open with lastDate AFTER ${TODAY} (or ongoing walk-in/rolling hiring).
+1. Provide 4 to 5 distinct openings per category (total ~24 to 30 jobs).
+2. Every job MUST have lastDate AFTER ${TODAY} (format YYYY-MM-DD).
 3. Use ONLY one of these exact category strings: "Govt / Sarkari", "PSUs", "IT & Corporate", "Freshers", "Internships", "Walk-in".
 4. Optimize titles and summaries for Google Search SEO in India (include Role, Organization, Year 2026, Qualification, Location, Apply Online).
 5. Provide real official career/notification URLs only.
@@ -63,31 +57,38 @@ Return ONLY a valid JSON array (no markdown fences):
 ]
 `;
 
-  for (const modelName of MODELS_TO_TRY) {
+  const attempts = [
+    { label: "gemini-3.5-flash-lite + Google Search", useSearch: true },
+    { label: "gemini-3.5-flash-lite (Standard Fallback)", useSearch: false }
+  ];
+
+  for (const attempt of attempts) {
     try {
-      console.log(`Attempting single-call research using model: ${modelName}...`);
+      console.log(`Attempting single-call research using: ${attempt.label}...`);
+      const config = { temperature: 0.2 };
+      if (attempt.useSearch) {
+        config.tools = [{ googleSearch: {} }];
+      }
+
       const response = await ai.models.generateContent({
-        model: modelName,
+        model: "gemini-3.5-flash-lite",
         contents: prompt,
-        config: {
-          tools: [{ googleSearch: {} }],
-          temperature: 0.2
-        }
+        config
       });
 
       const rawText = response.text || "[]";
       const jsonMatch = rawText.match(/\[[\s\S]*\]/);
       if (!jsonMatch) {
-        console.warn(`No JSON array returned by ${modelName}, trying next...`);
+        console.warn(`No JSON array returned by ${attempt.label}, trying fallback...`);
         continue;
       }
       const parsed = JSON.parse(jsonMatch[0]);
       if (Array.isArray(parsed) && parsed.length > 0) {
-        console.log(`Success with ${modelName}! Fetched ${parsed.length} jobs.`);
+        console.log(`Success with ${attempt.label}! Fetched ${parsed.length} jobs.`);
         return parsed;
       }
     } catch (err) {
-      console.warn(`Model ${modelName} failed: ${err.message}`);
+      console.warn(`${attempt.label} failed: ${err.message}`);
     }
   }
   return [];
