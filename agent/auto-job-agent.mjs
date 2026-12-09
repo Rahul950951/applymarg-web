@@ -9,37 +9,49 @@ const db = getFirestore();
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
-const CATEGORIES = [
-  { name: "Govt / Sarkari", queryHint: "Latest Central and State Government Sarkari Naukri notifications in India" },
-  { name: "PSUs", queryHint: "Latest PSU recruitment notifications in India (ONGC, NTPC, BHEL, IOCL, GAIL, SAIL, BEL, HAL, PGCIL, Coal India etc.)" },
-  { name: "IT & Corporate", queryHint: "Latest MNC and IT company job openings in India (Infosys, TCS, Wipro, Accenture, Cognizant, Capgemini, HCL, Amazon, Microsoft, Google etc.)" },
-  { name: "Freshers", queryHint: "Latest Off-Campus drives and entry-level jobs strictly for Freshers (2024, 2025, 2026 batch) in India" },
-  { name: "Internships", queryHint: "Latest paid internships and summer/winter industrial training openings for students and graduates in India" },
-  { name: "Walk-in", queryHint: "Latest Walk-in interviews and direct recruitment drives happening this week across major Indian cities" }
+const VALID_CATEGORIES = [
+  "Govt / Sarkari",
+  "PSUs",
+  "IT & Corporate",
+  "Freshers",
+  "Internships",
+  "Walk-in"
+];
+
+const MODELS_TO_TRY = [
+  "gemini-3-flash-preview",
+  "gemini-3.5-flash-lite",
+  "gemini-2.5-flash-lite"
 ];
 
 const TODAY = new Date().toISOString().split("T")[0];
 
-async function fetchAllCurrentJobs(catObj) {
+async function fetchAllCurrentJobsSingleCall() {
   const prompt = `
-Today's date is ${TODAY}. Search Google thoroughly and list ALL currently active, real, verified recruitment openings in India matching:
-Category: "${catObj.name}" (${catObj.queryHint}).
+Today's date is ${TODAY}. Search Google thoroughly and list ALL currently active, real, verified recruitment openings across India in a single comprehensive JSON array covering all 6 categories:
+1. "Govt / Sarkari" (Central & State Government Sarkari Naukri, SSC, UPSC, Railway, Banking, Teaching, Defence)
+2. "PSUs" (ONGC, NTPC, BHEL, IOCL, GAIL, SAIL, BEL, HAL, PGCIL, Coal India, DRDO, ISRO etc.)
+3. "IT & Corporate" (Infosys, TCS, Wipro, Accenture, Cognizant, Capgemini, HCL, Amazon, Microsoft, Google, product & service MNCs)
+4. "Freshers" (Off-campus drives & entry-level openings strictly for 2024, 2025, 2026 batch freshers in India)
+5. "Internships" (Paid internships & summer/winter industrial training openings for students & graduates in India)
+6. "Walk-in" (Walk-in interviews & direct recruitment drives happening this week across Indian cities)
 
 Rules:
-1. Do NOT restrict to just 2 jobs—return as many real, currently open notifications/drives as available right now (aim for 5 to 8 distinct active openings if available).
+1. Aim for 4 to 6 distinct currently active openings per category (total ~24 to 36 real jobs).
 2. Every job MUST be currently open with lastDate AFTER ${TODAY} (or ongoing walk-in/rolling hiring).
-3. Optimize titles and summaries for Google Search SEO in India (include Role, Organization, Year 2026, Qualification, Location, Apply Online).
-4. Provide real official career/notification URLs only.
+3. Use ONLY one of these exact category strings: "Govt / Sarkari", "PSUs", "IT & Corporate", "Freshers", "Internships", "Walk-in".
+4. Optimize titles and summaries for Google Search SEO in India (include Role, Organization, Year 2026, Qualification, Location, Apply Online).
+5. Provide real official career/notification URLs only.
 
 Return ONLY a valid JSON array (no markdown fences):
 [
   {
     "title": "SEO-friendly Job Title with Organization & Year",
     "org": "Official Organization / Company Name",
-    "category": "${catObj.name}",
+    "category": "Govt / Sarkari",
     "location": "City, State or Pan India / Remote",
     "qualification": "Required Degree / Diploma / 12th / B.Tech / Any Graduate",
-    "vacancies": "Number of posts or Multiple Openings",
+    "totalVacancies": "Number of posts or Multiple Openings",
     "lastDate": "YYYY-MM-DD",
     "salary": "Pay Scale / CTC / Stipend",
     "fee": "Application Fee or Free",
@@ -51,23 +63,38 @@ Return ONLY a valid JSON array (no markdown fences):
 ]
 `;
 
-  const response = await ai.models.generateContent({
-    model: "gemini-3.5-flash-lite",
-    contents: prompt,
-    config: {
-      tools: [{ googleSearch: {} }],
-      temperature: 0.2
-    }
-  });
+  for (const modelName of MODELS_TO_TRY) {
+    try {
+      console.log(`Attempting single-call research using model: ${modelName}...`);
+      const response = await ai.models.generateContent({
+        model: modelName,
+        contents: prompt,
+        config: {
+          tools: [{ googleSearch: {} }],
+          temperature: 0.2
+        }
+      });
 
-  const rawText = response.text || "[]";
-  const jsonMatch = rawText.match(/\[[\s\S]*\]/);
-  if (!jsonMatch) return [];
-  return JSON.parse(jsonMatch[0]);
+      const rawText = response.text || "[]";
+      const jsonMatch = rawText.match(/\[[\s\S]*\]/);
+      if (!jsonMatch) {
+        console.warn(`No JSON array returned by ${modelName}, trying next...`);
+        continue;
+      }
+      const parsed = JSON.parse(jsonMatch[0]);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        console.log(`Success with ${modelName}! Fetched ${parsed.length} jobs.`);
+        return parsed;
+      }
+    } catch (err) {
+      console.warn(`Model ${modelName} failed: ${err.message}`);
+    }
+  }
+  return [];
 }
 
 async function runAgent() {
-  console.log(`Starting ApplyMarg All-Current-Openings Agent on ${TODAY}...`);
+  console.log(`Starting ApplyMarg Single-Call All-Openings Agent on ${TODAY}...`);
   const jobsCol = db.collection("artifacts").doc("applymarg").collection("public").doc("data").collection("jobs");
 
   const existingSnap = await jobsCol.get();
@@ -80,37 +107,32 @@ async function runAgent() {
     allDocIds.push(doc.id);
   });
 
+  const jobs = await fetchAllCurrentJobsSingleCall();
   let addedCount = 0;
 
-  for (const catObj of CATEGORIES) {
-    console.log(`Researching all current openings for: ${catObj.name}...`);
-    try {
-      const jobs = await fetchAllCurrentJobs(catObj);
-      for (const job of jobs) {
-        if (!job.title || !job.applyLink) continue;
-        const normalizedTitle = job.title.trim().toLowerCase();
+  for (const job of jobs) {
+    if (!job.title || !job.applyLink) continue;
+    const cat = VALID_CATEGORIES.includes(job.category) ? job.category : "Govt / Sarkari";
+    const normalizedTitle = job.title.trim().toLowerCase();
 
-        if (existingTitles.has(normalizedTitle)) {
-          console.log(`Skipped duplicate: ${job.title}`);
-          continue;
-        }
-
-        const docRef = await jobsCol.add({
-          ...job,
-          category: catObj.name,
-          postedDate: TODAY,
-          createdAt: FieldValue.serverTimestamp(),
-          source: "ApplyMarg AI Research Agent"
-        });
-
-        existingTitles.add(normalizedTitle);
-        allDocIds.push(docRef.id);
-        addedCount++;
-        console.log(`Published [${catObj.name}]: ${job.title}`);
-      }
-    } catch (err) {
-      console.error(`Error fetching category ${catObj.name}:`, err.message);
+    if (existingTitles.has(normalizedTitle)) {
+      console.log(`Skipped duplicate: ${job.title}`);
+      continue;
     }
+
+    const docRef = await jobsCol.add({
+      ...job,
+      category: cat,
+      totalVacancies: job.totalVacancies || job.vacancies || "Multiple Openings",
+      postedDate: TODAY,
+      createdAt: FieldValue.serverTimestamp(),
+      source: "ApplyMarg AI Research Agent"
+    });
+
+    existingTitles.add(normalizedTitle);
+    allDocIds.push(docRef.id);
+    addedCount++;
+    console.log(`Published [${cat}]: ${job.title}`);
   }
 
   updateSitemap(allDocIds);
