@@ -2,9 +2,8 @@ name: Daily ApplyMarg AI Job Agent
 
 on:
   schedule:
-    # Runs every day at 02:30 UTC (8:00 AM IST)
-    - cron: "30 2 * * *"
-  workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
+    - cron: '30 2 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,10 +18,10 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: '20'
 
       - name: Install agent dependencies
-        run: npm install --no-audit --no-fund firebase-admin @google/genai @google-cloud/firestore
+        run: npm install --no-save --no-audit --no-fund firebase-admin @google/genai @google-cloud/firestore
 
       - name: Run AI Job Research & Publisher Agent
         env:
@@ -35,5 +34,9 @@ jobs:
           git config user.name "ApplyMarg Bot"
           git config user.email "bot@applymarg.web.app"
           git add public/sitemap.xml
-          git diff --cached --quiet || (git commit -m "Auto-update sitemap with new daily jobs" && git push)
-
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update sitemap with new daily jobs"
+            git push
+          else
+            echo "No sitemap changes to commit."
+          fi
