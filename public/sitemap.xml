@@ -2,44 +2,188 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://applymarg.web.app/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://applymarg.web.app/?category=Govt%20%2F%20Sarkari</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://applymarg.web.app/?category=PSUs</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://applymarg.web.app/?category=IT%20%26%20Corporate</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://applymarg.web.app/?category=Freshers</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://applymarg.web.app/?category=Internships</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://applymarg.web.app/?category=Walk-in</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=x57bhZ3i0SKlFAfwdrgZ</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=dhusdAq4RsmXvgFlLJ1s</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=q4ONwc6ahFJYVug2yXn4</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=xnyCtUS5Ff1SQCvIMCuM</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=L5jJnn7SaJBjnyC5JeCy</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=m69pnOokl6zKFXL1wHFI</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=4YcnxijZaTduglwGSCcf</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=5yYc4ijd7oq9FXhQ5pWD</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=UWvuYKTuF8b4zCLFpFHo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=xWVSJckS3CHDJ8aaeeBI</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=Xkj5YRoXAMAXE72KHYlM</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=EgkYmargxfgllUhD4Tmm</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=KtsB7XC71OgO7xffU9Yc</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=Wq3VxWUOyqB3m89hXdYg</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=jVlKtmFaGinVYFMnI4Yq</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=9CXwftKiLXyUXygRjaps</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=Zx6rCXIB2cCsGg06RCX4</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=cV6yryjFsAIBWoJY8EKJ</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=pGLjWjgUlQf3d51YGVBf</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=Fd7t76jMEPVPNcQN8QI3</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=uHGSj8WnnfkyWhRcFnPe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=3XSZUOrhseMpqSLxmisX</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=QyZx0CV72sl1eAUUnm4w</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://applymarg.web.app/?job=xln6XG2oHgr9vyKuMYzg</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
